@@ -5075,10 +5075,8 @@
         "Adagiare mezzo filetto d'acciuga su ogni sardina, arrotolare dalla testa verso la coda e sistemarle strette in una pirofila.",
         "Cospargere con pangrattato e olio e cuocere in forno a 180°C per circa 20 minuti."
       ]
-    }
-  ]
-},
-{
+    },
+    {
       "id": "air-fryer-crocchette-di-patate",
       "titolo": "Crocchette di patate",
       "porzioni_base": 4,
@@ -5259,3 +5257,5 @@
         "Posizionare su Air Fry e cuocere a 260° C per 20 minuti."
       ]
     }
+  ]
+}
