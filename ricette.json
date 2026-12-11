@@ -5077,4 +5077,185 @@
       ]
     }
   ]
-}
+},
+{
+      "id": "air-fryer-crocchette-di-patate",
+      "titolo": "Crocchette di patate",
+      "porzioni_base": 4,
+      "tag": {
+        "macrocategoria": "friggitrice ad aria",
+        "cottura": "280° C, 6 min",
+        "categoria": "antipasto"
+      },
+      "ingredienti": [
+        { "nome": "patate", "quantita": null, "unita": null, "nota": "q.b." },
+        { "nome": "tuorli", "quantita": null, "unita": null, "nota": "q.b." },
+        { "nome": "formaggio grattugiato", "quantita": null, "unita": null, "nota": "q.b." },
+        { "nome": "noce moscata", "quantita": null, "unita": null, "nota": "q.b." },
+        { "nome": "pangrattato", "quantita": null, "unita": null, "nota": "per impanare" },
+        { "nome": "olio", "quantita": null, "unita": null, "nota": "un filo" },
+        { "nome": "sale", "quantita": null, "unita": null, "nota": "q.b." },
+        { "nome": "pepe", "quantita": null, "unita": null, "nota": "q.b." }
+      ],
+      "preparazione": [
+        "Preriscaldare il forno con all'interno l'Air Fry.",
+        "Lavare le patate e metterle a lessare per 15-20 minuti in acqua bollente salata conservando la buccia, poi lasciarle intiepidire e sbucciarle.",
+        "Sbattere i tuorli insaporendo con pepe, sale, noce moscata e formaggio grattugiato e unirli alle patate.",
+        "Formare crocchette cilindriche (circa 35 g a porzione), passarle prima nell'uovo sbattuto e poi nel pangrattato.",
+        "Riporre in freezer con un filo d'olio per 30 minuti, poi posizionare su Air Fry e cuocere a 280° C per 6 minuti."
+      ]
+    },
+    {
+      "id": "air-fryer-olive-ascolane",
+      "titolo": "Olive ascolane",
+      "porzioni_base": 4,
+      "tag": {
+        "macrocategoria": "friggitrice ad aria",
+        "cottura": "280° C, 20 minuti",
+        "categoria": "antipasto"
+      },
+      "ingredienti": [
+        { "nome": "olive verdi", "quantita": null, "unita": null, "nota": "q.b." },
+        { "nome": "carni miste", "quantita": null, "unita": null, "nota": "a dadini, q.b." },
+        { "nome": "cipolla", "quantita": null, "unita": null, "nota": "q.b." },
+        { "nome": "sedano", "quantita": null, "unita": null, "nota": "q.b." },
+        { "nome": "carota", "quantita": null, "unita": null, "nota": "q.b." },
+        { "nome": "vino bianco", "quantita": null, "unita": null, "nota": "q.b." },
+        { "nome": "uova", "quantita": null, "unita": null, "nota": "1 per impasto + sbattute per impanare" },
+        { "nome": "parmigiano grattugiato", "quantita": null, "unita": null, "nota": "q.b." },
+        { "nome": "mollica di pane", "quantita": null, "unita": null, "nota": "in briciole, q.b." },
+        { "nome": "noce moscata", "quantita": null, "unita": null, "nota": "q.b." },
+        { "nome": "scorza di limone grattugiata", "quantita": null, "unita": null, "nota": "q.b." },
+        { "nome": "farina", "quantita": null, "unita": null, "nota": "q.b." },
+        { "nome": "pangrattato", "quantita": null, "unita": null, "nota": "q.b." },
+        { "nome": "olio extravergine d'oliva", "quantita": 3, "unita": "cucchiai", "nota": "più filo per condire" },
+        { "nome": "sale", "quantita": null, "unita": null, "nota": "un pizzico" }
+      ],
+      "preparazione": [
+        "Tritare finemente cipolla, sedano e carota e rosolarli in tre cucchiai di olio evo; aggiungere le carni a dadini, sfumare con vino bianco e cuocere a fuoco dolce.",
+        "Lasciare raffreddare, macinare al mixer e amalgamare con noce moscata, scorza grattugiata di limone, un uovo, parmigiano grattugiato e mollica di pane sbriciolata fino a ottenere un composto morbido.",
+        "Denocciolare le olive tagliando la polpa a spirale dal picciolo, farcirle con palline di ripieno, ripassarle in farina, uova sbattute e pangrattato e metterle in freezer per almeno 30 minuti.",
+        "Preriscaldare il forno con l'Air Fry, condire le olive con un filo d'olio e un pizzico di sale e cuocere a 280° C per 20 minuti."
+      ]
+    },
+    {
+      "id": "air-fryer-mozzarelline-in-carrozza",
+      "titolo": "Mozzarelline in carrozza",
+      "porzioni_base": 4,
+      "tag": {
+        "macrocategoria": "friggitrice ad aria",
+        "cottura": "280° C, 8 minuti",
+        "categoria": "antipasto"
+      },
+      "ingredienti": [
+        { "nome": "pancarré", "quantita": null, "unita": null, "nota": "fette senza crosta" },
+        { "nome": "mozzarella", "quantita": null, "unita": null, "nota": "a fette sottili" },
+        { "nome": "latte", "quantita": null, "unita": null, "nota": "q.b." },
+        { "nome": "farina", "quantita": null, "unita": null, "nota": "q.b." },
+        { "nome": "uova", "quantita": null, "unita": null, "nota": "sbattute" },
+        { "nome": "pangrattato", "quantita": null, "unita": null, "nota": "q.b." },
+        { "nome": "olio", "quantita": null, "unita": null, "nota": "un filo" },
+        { "nome": "sale", "quantita": null, "unita": null, "nota": "un pizzico" },
+        { "nome": "pepe", "quantita": null, "unita": null, "nota": "un pizzico" }
+      ],
+      "preparazione": [
+        "Preriscaldare il forno con all'interno l'Air Fry; eliminare la crosta dal pancarré e affettare sottilmente la mozzarella.",
+        "Preparare quattro piatti separati con latte, farina, pangrattato e uova sbattute, aggiungendo un pizzico di sale e pepe a latte e uova.",
+        "Bagnare leggermente il pane nel latte, inserire una fetta di mozzarella tra due fette e compattare; passare i quadratini nell'uovo, poi nella farina, ancora nell'uovo e infine nel pangrattato.",
+        "Mettere in freezer per 30 minuti, poi adagiare su Air Fry con un filo d'olio e cuocere a 280° C per 8 minuti."
+      ]
+    },
+    {
+      "id": "air-fryer-nuggets-di-pollo",
+      "titolo": "Nuggets di pollo",
+      "porzioni_base": 4,
+      "tag": {
+        "macrocategoria": "friggitrice ad aria",
+        "cottura": "280° C, 20 minuti",
+        "categoria": "secondo"
+      },
+      "ingredienti": [
+        { "nome": "pollo", "quantita": null, "unita": null, "nota": "a cubetti di circa 3 cm" },
+        { "nome": "uova", "quantita": null, "unita": null, "nota": "sbattute con un filo d'olio" },
+        { "nome": "pangrattato", "quantita": null, "unita": null, "nota": "q.b." },
+        { "nome": "olio", "quantita": null, "unita": null, "nota": "un filo" },
+        { "nome": "sale", "quantita": null, "unita": null, "nota": "q.b." },
+        { "nome": "pepe", "quantita": null, "unita": null, "nota": "q.b." }
+      ],
+      "preparazione": [
+        "Preriscaldare il forno con all'interno l'Air Fry.",
+        "Tagliare il pollo a cubetti regolari di circa 3 cm e massaggiarli con sale e pepe.",
+        "Passare i bocconcini nelle uova sbattute con un filo d'olio e poi nel pangrattato.",
+        "Disporre su Air Fry e cuocere a 280° C per 20 minuti."
+      ]
+    },
+    {
+      "id": "air-fryer-verdure-pastellate",
+      "titolo": "Verdure pastellate",
+      "porzioni_base": 4,
+      "tag": {
+        "macrocategoria": "friggitrice ad aria",
+        "cottura": "280° C, 20 minuti",
+        "categoria": "contorno"
+      },
+      "ingredienti": [
+        { "nome": "zucchine", "quantita": null, "unita": null, "nota": "a bastoncino" },
+        { "nome": "cavolfiore", "quantita": null, "unita": null, "nota": "a rosette" },
+        { "nome": "carciofi", "quantita": null, "unita": null, "nota": "a fettine" },
+        { "nome": "farine", "quantita": null, "unita": null, "nota": "q.b." },
+        { "nome": "zenzero", "quantita": null, "unita": null, "nota": "q.b." },
+        { "nome": "bicarbonato", "quantita": null, "unita": null, "nota": "q.b." },
+        { "nome": "acqua", "quantita": null, "unita": null, "nota": "a temperatura ambiente, q.b." },
+        { "nome": "sale", "quantita": null, "unita": null, "nota": "q.b." }
+      ],
+      "preparazione": [
+        "Preriscaldare il forno con all'interno l'Air Fry; lavare e tagliare zucchine a bastoncino, cavolfiore a rosette e carciofi a fettine, poi sbollentarli in acqua salata per qualche minuto e scolarli.",
+        "Mescolare le farine con zenzero, bicarbonato e sale, unire gradualmente l'acqua a temperatura ambiente frustando fino a una pastella cremosa e far riposare coperta in frigo per 10 minuti.",
+        "Immergere velocemente le verdure nella pastella con una pinza, disporle su teglia e riporre in freezer per almeno 30 minuti.",
+        "Trasferire le verdure su Air Fry e cuocere a 280° C per 20 minuti."
+      ]
+    },
+    {
+      "id": "air-fryer-patatine-fritte",
+      "titolo": "Patatine fritte",
+      "porzioni_base": 4,
+      "tag": {
+        "macrocategoria": "friggitrice ad aria",
+        "cottura": "250° C, 6 minuti",
+        "categoria": "contorno"
+      },
+      "ingredienti": [
+        { "nome": "patate", "quantita": null, "unita": null, "nota": "a fiammifero di circa 1 cm" },
+        { "nome": "olio", "quantita": null, "unita": null, "nota": "un filo" },
+        { "nome": "sale", "quantita": null, "unita": null, "nota": "q.b." }
+      ],
+      "preparazione": [
+        "Pelare le patate e tagliarle a fiammifero con spessore di circa 1 cm.",
+        "Cuocerle in abbondante acqua salata bollente per 10 minuti mentre si preriscalda il forno con l'Air Fry.",
+        "Scolare, asciugare, condire con un filo d'olio e sale e cuocere su Air Fry a 250° C per 6 minuti."
+      ]
+    },
+    {
+      "id": "air-fryer-fritto-misto",
+      "titolo": "Fritto misto",
+      "porzioni_base": 4,
+      "tag": {
+        "macrocategoria": "friggitrice ad aria",
+        "cottura": "260° C, 20 minuti",
+        "categoria": "secondo"
+      },
+      "ingredienti": [
+        { "nome": "pesce misto (totani, gamberi)", "quantita": null, "unita": null, "nota": "pulito e asciugato" },
+        { "nome": "farina di semola", "quantita": null, "unita": null, "nota": "q.b." },
+        { "nome": "pangrattato", "quantita": null, "unita": null, "nota": "q.b." },
+        { "nome": "prezzemolo tritato", "quantita": null, "unita": null, "nota": "q.b." },
+        { "nome": "olio", "quantita": null, "unita": null, "nota": "un filo + per condire" },
+        { "nome": "sale", "quantita": null, "unita": null, "nota": "q.b." },
+        { "nome": "pepe", "quantita": null, "unita": null, "nota": "q.b." }
+      ],
+      "preparazione": [
+        "Preriscaldare il forno con all'interno l'Air Fry; pulire il pesce eliminando residui dai ciuffi di totano e carapace e filo nero dai gamberi, poi lasciarlo su carta assorbente e condire con un filo d'olio.",
+        "Mescolare farina di semola, pangrattato, prezzemolo tritato, sale e pepe e impanare il pesce in modo uniforme.",
+        "Posizionare su Air Fry e cuocere a 260° C per 20 minuti."
+      ]
+    }
