@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ricette &amp; Lista della Spesa</title>
+  <meta name="theme-color" content="#2d6a4f" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="app-header">
+    <div class="header-content">
+      <h1>Ricette &amp; Spesa</h1>
+      <span id="connection-status" class="status-badge online">Online</span>
+    </div>
+    <nav class="tabs" role="tablist">
+      <button id="tab-ricette" class="tab-btn active" role="tab" aria-selected="true">
+        Ricette (<span id="count-ricette">0</span>)
+      </button>
+      <button id="tab-spesa" class="tab-btn" role="tab" aria-selected="false">
+        Lista Spesa (<span id="count-spesa">0</span>)
+      </button>
+    </nav>
+  </header>
+
+  <main class="container">
+    <div id="offline-banner" class="banner warning hidden">
+      Connessione assente: per caricare o aggiornare il ricettario è necessaria una connessione a internet.
+    </div>
+    <div id="error-banner" class="banner error hidden"></div>
+
+    <!-- SEZIONE RICETTE -->
+    <section id="view-ricette" class="view active">
+      <div class="filters-box">
+        <input
+          type="search"
+          id="search-input"
+          placeholder="Cerca ricetta o ingrediente..."
+          aria-label="Cerca ricetta o ingrediente"
+        />
+        <div id="dynamic-filters" class="dynamic-filters"></div>
+      </div>
+
+      <div id="ricette-list" class="cards-grid"></div>
+    </section>
+
+    <!-- SEZIONE LISTA SPESA -->
+    <section id="view-spesa" class="view hidden">
+      <div class="spesa-selected-box">
+        <div class="section-header">
+          <h2>Ricette selezionate</h2>
+          <button id="clear-spesa-btn" class="btn-secondary small" type="button">Svuota tutto</button>
+        </div>
+        <div id="selected-recipes-list" class="selected-recipes"></div>
+      </div>
+
+      <div class="spesa-items-box">
+        <div class="section-header">
+          <h2>Ingredienti da acquistare</h2>
+          <button id="clear-checked-btn" class="btn-secondary small" type="button">Rimuovi spuntati</button>
+        </div>
+        <div class="add-custom-item">
+          <input type="text" id="custom-item-input" placeholder="Aggiungi prodotto extra (es. Pane, Acqua)..." />
+          <button id="add-custom-btn" class="btn-primary small" type="button">Aggiungi</button>
+        </div>
+        <ul id="shopping-list" class="shopping-list"></ul>
+      </div>
+    </section>
+  </main>
+
+  <!-- MODALE DETTAGLIO RICETTA -->
+  <div id="recipe-modal" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-content">
+      <button id="close-modal-btn" class="close-btn" aria-label="Chiudi">&times;</button>
+      <div id="modal-body"></div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

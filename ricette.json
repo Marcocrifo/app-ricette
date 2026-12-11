@@ -1,0 +1,5080 @@
+{
+  "ricette": [
+    {
+      "id": "abruzzo-insalata-di-arance",
+      "titolo": "Insalata di arance abruzzese",
+      "porzioni_base": 4,
+      "tag": {
+        "regione": "Abruzzo",
+        "stile": "cucina povera",
+        "categoria": "antipasto"
+      },
+      "ingredienti": [
+        {
+          "nome": "arance",
+          "quantita": 3,
+          "unita": "pz"
+        },
+        {
+          "nome": "filetti d'acciughe",
+          "quantita": null,
+          "unita": null,
+          "nota": "1-2 a fetta"
+        },
+        {
+          "nome": "olio extravergine d'oliva",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        },
+        {
+          "nome": "sale",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        }
+      ],
+      "preparazione": [
+        "Lavare bene le arance e, senza sbucciarle, tagliarle a fette in senso orizzontale.",
+        "Disporre le fette in un piatto di portata, salarle un poco e adagiare sopra ogni fetta 1-2 filetti d'acciuga.",
+        "Irrorare con olio. Normalmente si serve come antipasto, ma aggiungendo mais o riso può essere un piatto unico."
+      ]
+    },
+    {
+      "id": "abruzzo-pallotte-cace-e-ove",
+      "titolo": "Pallotte cace e ove",
+      "porzioni_base": 10,
+      "tag": {
+        "regione": "Abruzzo",
+        "stile": "cucina povera",
+        "categoria": "secondo"
+      },
+      "ingredienti": [
+        {
+          "nome": "pecorino stagionato",
+          "quantita": 500,
+          "unita": "g"
+        },
+        {
+          "nome": "mollica di pane casereccio",
+          "quantita": 350,
+          "unita": "g"
+        },
+        {
+          "nome": "uova",
+          "quantita": 8,
+          "unita": "pz"
+        },
+        {
+          "nome": "prezzemolo tritato",
+          "quantita": 2,
+          "unita": "cucchiai"
+        },
+        {
+          "nome": "pomodori maturi",
+          "quantita": 1000,
+          "unita": "g"
+        },
+        {
+          "nome": "cipolla piccola",
+          "quantita": 1,
+          "unita": "pz"
+        },
+        {
+          "nome": "basilico",
+          "quantita": 1,
+          "unita": "mazzetto"
+        },
+        {
+          "nome": "aglio",
+          "quantita": 2,
+          "unita": "spicchi"
+        },
+        {
+          "nome": "olio extravergine d'oliva",
+          "quantita": 3,
+          "unita": "cucchiai"
+        },
+        {
+          "nome": "olio di oliva per friggere",
+          "quantita": 200,
+          "unita": "ml"
+        },
+        {
+          "nome": "sale",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        }
+      ],
+      "preparazione": [
+        "Preparare un impasto morbido con le uova, il formaggio grattugiato, la mollica del pane ammollata in acqua e strizzata, l'aglio e il prezzemolo tritati finemente.",
+        "Formare delle piccole polpette (2 o 3 a persona), friggerle in abbondante olio fumante e sgocciolarle su carta assorbente.",
+        "Soffriggere la cipolla affettata finemente con 3 cucchiai d'olio, unire i pomodori pelati a pezzetti e qualche foglia di basilico.",
+        "Salare, unire le polpette fritte e lasciarle insaporire nel sugo per 20 minuti aggiungendo poca acqua calda se necessario."
+      ]
+    },
+    {
+      "id": "abruzzo-fracchiata-abruzzese",
+      "titolo": "Fracchiata abruzzese",
+      "porzioni_base": 4,
+      "tag": {
+        "regione": "Abruzzo",
+        "stile": "cucina povera",
+        "categoria": "primo"
+      },
+      "ingredienti": [
+        {
+          "nome": "farina di ceci",
+          "quantita": 300,
+          "unita": "g"
+        },
+        {
+          "nome": "acciughe salate",
+          "quantita": 50,
+          "unita": "g"
+        },
+        {
+          "nome": "farina",
+          "quantita": 1,
+          "unita": "cucchiaio"
+        },
+        {
+          "nome": "peperoncini secchi non piccanti",
+          "quantita": 50,
+          "unita": "g"
+        },
+        {
+          "nome": "olio extravergine d'oliva",
+          "quantita": 100,
+          "unita": "ml"
+        },
+        {
+          "nome": "sale",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        }
+      ],
+      "preparazione": [
+        "Portare a bollore 750 ml di acqua salata, versare a pioggia la farina di ceci setacciata mescolando per evitare grumi.",
+        "Cuocere a fuoco basso per 45 minuti mescolando continuamente.",
+        "Risciacquare le acciughe, diliscarle, passarle nella farina e friggerle nell'olio d'oliva; friggere separatamente i peperoncini secchi.",
+        "Versare la polenta nei piatti fondi e condire con acciughe fritte, peperoncini e l'olio di cottura."
+      ]
+    },
+    {
+      "id": "abruzzo-sorcetti-verdi",
+      "titolo": "Sorcetti verdi",
+      "porzioni_base": 6,
+      "tag": {
+        "regione": "Abruzzo",
+        "stile": "cucina povera",
+        "categoria": "primo"
+      },
+      "ingredienti": [
+        {
+          "nome": "patate",
+          "quantita": 500,
+          "unita": "g"
+        },
+        {
+          "nome": "spinaci lessi",
+          "quantita": 50,
+          "unita": "g"
+        },
+        {
+          "nome": "farina",
+          "quantita": 700,
+          "unita": "g"
+        },
+        {
+          "nome": "uova",
+          "quantita": 2,
+          "unita": "pz"
+        },
+        {
+          "nome": "pecorino",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        },
+        {
+          "nome": "sugo di pomodoro",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        },
+        {
+          "nome": "sale",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        }
+      ],
+      "preparazione": [
+        "Bollire le patate, schiacciarle sulla spianatoia e farle raffreddare.",
+        "Unire gli spinaci tritati, le uova, il sale e la farina; formare dei cilindri di 1 cm di diametro e tagliarli a pezzettini.",
+        "Cuocere in acqua bollente, scolare appena vengono a galla e condire con sugo di pomodoro e pecorino grattugiato."
+      ]
+    },
+    {
+      "id": "abruzzo-tacchino-alla-canzanese",
+      "titolo": "Tacchino alla canzanese",
+      "porzioni_base": 7,
+      "tag": {
+        "regione": "Abruzzo",
+        "stile": "cucina povera",
+        "categoria": "secondo"
+      },
+      "ingredienti": [
+        {
+          "nome": "cosce di tacchino",
+          "quantita": 2,
+          "unita": "pz"
+        },
+        {
+          "nome": "erbe aromatiche fresche",
+          "quantita": null,
+          "unita": null,
+          "nota": "rosmarino, salvia, timo, maggiorana, alloro"
+        },
+        {
+          "nome": "cipolla",
+          "quantita": 1,
+          "unita": "pz"
+        },
+        {
+          "nome": "aglio",
+          "quantita": 3,
+          "unita": "spicchi"
+        },
+        {
+          "nome": "vino bianco secco",
+          "quantita": 2,
+          "unita": "bicchieri"
+        },
+        {
+          "nome": "colla di pesce",
+          "quantita": 2,
+          "unita": "fogli"
+        },
+        {
+          "nome": "olio extravergine d'oliva",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        },
+        {
+          "nome": "pepe in grani",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        },
+        {
+          "nome": "sale",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        }
+      ],
+      "preparazione": [
+        "Pulire e tagliare a pezzi le cosce di tacchino, rosolare la cipolla in olio d'oliva e aggiungere il tacchino a fuoco vivo.",
+        "Unire erbe aromatiche, aglio, pepe in grani, sale e sfumare con il vino bianco.",
+        "Coprire e cuocere a fuoco basso per circa 1 ora aggiungendo acqua calda se necessario fino a ottenere abbondante fondo di cottura.",
+        "Disossare la carne, sistemarla in un contenitore, filtrare il brodo di cottura, sciogliervi la colla di pesce ammollata e versare sulla carne.",
+        "Lasciare raffreddare in frigorifero per almeno una notte prima di servire a fette."
+      ]
+    },
+    {
+      "id": "abruzzo-ceppe-al-sugo",
+      "titolo": "Ceppe al sugo",
+      "porzioni_base": 8,
+      "tag": {
+        "regione": "Abruzzo",
+        "stile": "cucina povera",
+        "categoria": "primo"
+      },
+      "ingredienti": [
+        {
+          "nome": "farina bianca",
+          "quantita": 1000,
+          "unita": "g"
+        },
+        {
+          "nome": "uova",
+          "quantita": 6,
+          "unita": "pz"
+        },
+        {
+          "nome": "olio extravergine d'oliva",
+          "quantita": 0.5,
+          "unita": "bicchiere"
+        },
+        {
+          "nome": "ragù di carne",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        },
+        {
+          "nome": "pecorino o parmigiano grattugiato",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        },
+        {
+          "nome": "sale",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        }
+      ],
+      "preparazione": [
+        "Impastare la farina con le uova e poca acqua, ungere con olio e lasciar riposare 30 minuti.",
+        "Dividere in bastoncini da 15 cm e avvolgerli attorno a un ferro sottile per formare i maccheroni forati.",
+        "Cuocere in acqua bollente salata per 10-15 minuti, scolare e condire con ragù di carne e formaggio grattugiato."
+      ]
+    },
+    {
+      "id": "basilicata-lagane-e-ceci",
+      "titolo": "Lagane e ceci",
+      "porzioni_base": 4,
+      "tag": {
+        "regione": "Basilicata",
+        "stile": "cucina povera",
+        "categoria": "primo"
+      },
+      "ingredienti": [
+        {
+          "nome": "ceci secchi",
+          "quantita": 300,
+          "unita": "g"
+        },
+        {
+          "nome": "lagane",
+          "quantita": 400,
+          "unita": "g"
+        },
+        {
+          "nome": "aglio",
+          "quantita": 2,
+          "unita": "spicchi"
+        },
+        {
+          "nome": "salvia e rosmarino",
+          "quantita": 1,
+          "unita": "mazzetto"
+        },
+        {
+          "nome": "cipolla",
+          "quantita": 0.5,
+          "unita": "pz"
+        },
+        {
+          "nome": "sedano",
+          "quantita": 1,
+          "unita": "gambo"
+        },
+        {
+          "nome": "strutto",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        },
+        {
+          "nome": "peperoncino",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        },
+        {
+          "nome": "olio extravergine d'oliva",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        },
+        {
+          "nome": "sale",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        }
+      ],
+      "preparazione": [
+        "Ammollare i ceci la sera prima con mezzo cucchiaino di bicarbonato, poi cuocerli con cipolla, aglio, sedano, salvia e rosmarino.",
+        "Schiacciare metà dei ceci cotti e rimetterli in pentola per 5 minuti.",
+        "Cuocere le lagane al dente, scolarle, unirle ai ceci e condire con aglio e peperoncino rosolati nello strutto."
+      ]
+    },
+    {
+      "id": "basilicata-ciambotta",
+      "titolo": "Ciambotta",
+      "porzioni_base": 4,
+      "tag": {
+        "regione": "Basilicata",
+        "stile": "cucina povera",
+        "categoria": "contorno"
+      },
+      "ingredienti": [
+        {
+          "nome": "patate",
+          "quantita": 250,
+          "unita": "g"
+        },
+        {
+          "nome": "peperoni",
+          "quantita": 250,
+          "unita": "g"
+        },
+        {
+          "nome": "melanzane",
+          "quantita": 250,
+          "unita": "g"
+        },
+        {
+          "nome": "pomodori",
+          "quantita": 250,
+          "unita": "g"
+        },
+        {
+          "nome": "aglio",
+          "quantita": 1,
+          "unita": "spicchio"
+        },
+        {
+          "nome": "peperoncino",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        },
+        {
+          "nome": "olio d'oliva",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        },
+        {
+          "nome": "sale",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        }
+      ],
+      "preparazione": [
+        "Affettare le melanzane, salarle e lasciarle spurgare per 1 ora, poi lavarle e asciugarle.",
+        "Tagliare patate a cubetti, peperoni a listarelle e pomodori pelati senza semi a pezzetti.",
+        "Friggere separatamente melanzane, patate e peperoni, riunirli con pomodori, aglio e sale e cuocere lentamente per 1 ora."
+      ]
+    },
+    {
+      "id": "basilicata-acquasale",
+      "titolo": "Acquasale",
+      "porzioni_base": 2,
+      "tag": {
+        "regione": "Basilicata",
+        "stile": "cucina povera",
+        "categoria": "piatto unico"
+      },
+      "ingredienti": [
+        {
+          "nome": "pane casereccio",
+          "quantita": 2,
+          "unita": "fette spesse"
+        },
+        {
+          "nome": "uova",
+          "quantita": 2,
+          "unita": "pz"
+        },
+        {
+          "nome": "cipolla",
+          "quantita": 30,
+          "unita": "g"
+        },
+        {
+          "nome": "peperoni secchi",
+          "quantita": 2,
+          "unita": "pz"
+        },
+        {
+          "nome": "olio extravergine d'oliva",
+          "quantita": 60,
+          "unita": "g"
+        },
+        {
+          "nome": "sale",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        }
+      ],
+      "preparazione": [
+        "Soffriggere la cipolla tritata nell'olio extravergine d'oliva, unire i peperoni secchi spezzettati e dopo poco versare 350 g di acqua tiepida e sale.",
+        "Appena bolle unire le uova mescolando delicatamente senza romperle, poi versare sul pane nei piatti."
+      ]
+    },
+    {
+      "id": "basilicata-baccala-a-ciauredda",
+      "titolo": "Baccalà a ciauredda",
+      "porzioni_base": 4,
+      "tag": {
+        "regione": "Basilicata",
+        "stile": "cucina povera",
+        "categoria": "secondo"
+      },
+      "ingredienti": [
+        {
+          "nome": "baccalà ammollato",
+          "quantita": 500,
+          "unita": "g"
+        },
+        {
+          "nome": "cipolline fresche",
+          "quantita": 6,
+          "unita": "pz"
+        },
+        {
+          "nome": "pomodoro tondo maturo",
+          "quantita": 1,
+          "unita": "pz"
+        },
+        {
+          "nome": "aglio",
+          "quantita": 1,
+          "unita": "spicchio"
+        },
+        {
+          "nome": "prezzemolo tritato",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        },
+        {
+          "nome": "peperoncino",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        },
+        {
+          "nome": "olio extravergine d'oliva",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        },
+        {
+          "nome": "sale",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        }
+      ],
+      "preparazione": [
+        "Far imbiondire le cipolline affettate nell'olio, aggiungere pomodoro a pezzetti, aglio e un mestolo d'acqua e portare a bollore.",
+        "Unire il baccalà a cubetti senza pelle, prezzemolo e peperoncino, regolare di sale e ultimare la cottura."
+      ]
+    },
+    {
+      "id": "calabria-pitta-pizzulata",
+      "titolo": "Pitta pizzulata",
+      "porzioni_base": 4,
+      "tag": {
+        "regione": "Calabria",
+        "stile": "cucina povera",
+        "categoria": "lievitato"
+      },
+      "ingredienti": [
+        {
+          "nome": "farina",
+          "quantita": 300,
+          "unita": "g"
+        },
+        {
+          "nome": "sugna",
+          "quantita": 120,
+          "unita": "g"
+        },
+        {
+          "nome": "vino bianco secco",
+          "quantita": 0.25,
+          "unita": "bicchiere"
+        },
+        {
+          "nome": "uova",
+          "quantita": 3,
+          "unita": "pz"
+        },
+        {
+          "nome": "pecorino grattugiato",
+          "quantita": 50,
+          "unita": "g"
+        },
+        {
+          "nome": "pomodori pelati",
+          "quantita": 300,
+          "unita": "g"
+        },
+        {
+          "nome": "peperoncino piccante",
+          "quantita": 1,
+          "unita": "pz"
+        },
+        {
+          "nome": "sale",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        }
+      ],
+      "preparazione": [
+        "Impastare farina, 90 g di sugna sciolta, uova, pecorino, sale e vino bianco con poca acqua; far riposare 30 minuti.",
+        "Stendere nella tortiera unta, pizzicottare la superficie, farcire con pomodori pelati, peperoncino, sale e fiocchetti di sugna.",
+        "Cuocere in forno caldo per 35-40 minuti."
+      ]
+    },
+    {
+      "id": "calabria-patate-mpacchiuse",
+      "titolo": "Patate mpacchiuse",
+      "porzioni_base": 4,
+      "tag": {
+        "regione": "Calabria",
+        "stile": "cucina povera",
+        "categoria": "contorno"
+      },
+      "ingredienti": [
+        {
+          "nome": "patate",
+          "quantita": 800,
+          "unita": "g"
+        },
+        {
+          "nome": "peperoni rossi secchi",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        },
+        {
+          "nome": "olio extravergine d'oliva",
+          "quantita": 2,
+          "unita": "cucchiai"
+        },
+        {
+          "nome": "aglio",
+          "quantita": 1,
+          "unita": "spicchio"
+        },
+        {
+          "nome": "sale",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        }
+      ],
+      "preparazione": [
+        "Pelare e tagliare le patate a fettine tonde di mezzo centimetro.",
+        "Dorare l'aglio nell'olio ed eliminarlo, unire le patate e il sale e cuocere con coperchio girando di tanto in tanto senza spappolarle.",
+        "A quasi fine cottura aggiungere i peperoni secchi fritti leggermente a pezzi e dorare entrambi i lati."
+      ]
+    },
+    {
+      "id": "calabria-zuppa-di-cicoria",
+      "titolo": "Zuppa di cicoria",
+      "porzioni_base": 4,
+      "tag": {
+        "regione": "Calabria",
+        "stile": "cucina povera",
+        "categoria": "primo"
+      },
+      "ingredienti": [
+        {
+          "nome": "patate",
+          "quantita": 400,
+          "unita": "g"
+        },
+        {
+          "nome": "carote gialle",
+          "quantita": 2,
+          "unita": "pz"
+        },
+        {
+          "nome": "pomodori freschi",
+          "quantita": 5,
+          "unita": "pz"
+        },
+        {
+          "nome": "sedano",
+          "quantita": 1,
+          "unita": "costa"
+        },
+        {
+          "nome": "cicoria",
+          "quantita": 60,
+          "unita": "g"
+        },
+        {
+          "nome": "pecorino grattugiato",
+          "quantita": 100,
+          "unita": "g"
+        },
+        {
+          "nome": "pane abbrustolito",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        },
+        {
+          "nome": "sale",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        }
+      ],
+      "preparazione": [
+        "Bollire per circa 1 ora in 1,5 l di acqua patate a pezzi, carote a filetti, sedano, pomodori pelati e sale.",
+        "Lessare separatamente la cicoria, raffreddarla e unirla agli ortaggi.",
+        "Servire nelle scodelle su pane abbrustolito con pecorino grattugiato."
+      ]
+    },
+    {
+      "id": "calabria-pasta-e-broccoli",
+      "titolo": "Pasta e broccoli",
+      "porzioni_base": 4,
+      "tag": {
+        "regione": "Calabria",
+        "stile": "cucina povera",
+        "categoria": "primo"
+      },
+      "ingredienti": [
+        {
+          "nome": "pasta",
+          "quantita": 400,
+          "unita": "g"
+        },
+        {
+          "nome": "broccoli",
+          "quantita": 2,
+          "unita": "fasci"
+        },
+        {
+          "nome": "olio extravergine d'oliva",
+          "quantita": 150,
+          "unita": "ml"
+        },
+        {
+          "nome": "peperoncino rosso piccante",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        },
+        {
+          "nome": "aglio",
+          "quantita": 2,
+          "unita": "spicchi"
+        },
+        {
+          "nome": "sale",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        }
+      ],
+      "preparazione": [
+        "Lessare i broccoli in acqua salata e scolarli a tre quarti di cottura conservando l'acqua.",
+        "Insaporirli a fuoco lento con olio, aglio, poca acqua di cottura e infine peperoncino pestato, poi togliere l'aglio.",
+        "Cuocere la pasta nella stessa acqua, scolarla e condirla con i broccoli."
+      ]
+    },
+    {
+      "id": "calabria-carciofi-e-patate",
+      "titolo": "Carciofi e patate",
+      "porzioni_base": 4,
+      "tag": {
+        "regione": "Calabria",
+        "stile": "cucina povera",
+        "categoria": "contorno"
+      },
+      "ingredienti": [
+        {
+          "nome": "carciofi",
+          "quantita": 8,
+          "unita": "pz"
+        },
+        {
+          "nome": "succo di limone",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        },
+        {
+          "nome": "patate",
+          "quantita": 600,
+          "unita": "g"
+        },
+        {
+          "nome": "pangrattato",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        },
+        {
+          "nome": "pecorino grattugiato",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        },
+        {
+          "nome": "prezzemolo tritato",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        },
+        {
+          "nome": "aglio tritato",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        },
+        {
+          "nome": "olio d'oliva",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        },
+        {
+          "nome": "sale",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        },
+        {
+          "nome": "pepe",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        }
+      ],
+      "preparazione": [
+        "Pulire i carciofi, tagliarli in 8 spicchi e metterli in acqua e limone; pelare e affettare le patate.",
+        "Alternare strati di carciofi e patate in una tortiera unta e cosparsa di pangrattato, condendo ogni strato con prezzemolo, aglio, olio, sale e pepe.",
+        "Terminare con pangrattato e olio e cuocere in forno a 220°C per circa 45 minuti."
+      ]
+    },
+    {
+      "id": "calabria-insalata-di-alicine-crude",
+      "titolo": "Insalata di alicine crude",
+      "porzioni_base": 4,
+      "tag": {
+        "regione": "Calabria",
+        "stile": "cucina povera",
+        "categoria": "antipasto"
+      },
+      "ingredienti": [
+        {
+          "nome": "acciughe piccole",
+          "quantita": 400,
+          "unita": "g"
+        },
+        {
+          "nome": "aglio",
+          "quantita": 2,
+          "unita": "spicchi"
+        },
+        {
+          "nome": "peperoncino rosso piccante",
+          "quantita": 1,
+          "unita": "pz"
+        },
+        {
+          "nome": "olio d'oliva",
+          "quantita": 50,
+          "unita": "ml"
+        },
+        {
+          "nome": "sale",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        }
+      ],
+      "preparazione": [
+        "Pulire le acciughe eliminando la testa, disporle in una terrina e condire con olio d'oliva, aglio tritato, peperoncino pestato e sale.",
+        "Lasciar insaporire per qualche ora prima di servire."
+      ]
+    },
+    {
+      "id": "campania-scagliuozzoli-fritti",
+      "titolo": "Scagliuozzoli fritti",
+      "porzioni_base": 5,
+      "tag": {
+        "regione": "Campania",
+        "stile": "cucina povera",
+        "categoria": "antipasto"
+      },
+      "ingredienti": [
+        {
+          "nome": "farina di granturco",
+          "quantita": 200,
+          "unita": "g"
+        },
+        {
+          "nome": "olio extravergine d'oliva",
+          "quantita": 3,
+          "unita": "cucchiai"
+        },
+        {
+          "nome": "olio per friggere",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        },
+        {
+          "nome": "rosmarino o salvia",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        },
+        {
+          "nome": "sale",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        }
+      ],
+      "preparazione": [
+        "Cuocere la farina di granturco per almeno 1 ora in abbondante acqua salata con 2-3 cucchiai d'olio.",
+        "Stendere la polenta su un tagliere, farla raffreddare e tagliarla a triangoli o quadrati spessi 1 cm.",
+        "Friggere in olio ben caldo fino a doratura, asciugare su carta assorbente e servire con rosmarino o salvia."
+      ]
+    },
+    {
+      "id": "campania-frittata-di-maccheroni",
+      "titolo": "Frittata di maccheroni",
+      "porzioni_base": 8,
+      "tag": {
+        "regione": "Campania",
+        "stile": "cucina povera",
+        "categoria": "primo"
+      },
+      "ingredienti": [
+        {
+          "nome": "maccheroni",
+          "quantita": 1000,
+          "unita": "g"
+        },
+        {
+          "nome": "passata di pomodoro",
+          "quantita": 1000,
+          "unita": "g"
+        },
+        {
+          "nome": "cipolla",
+          "quantita": 1,
+          "unita": "pz"
+        },
+        {
+          "nome": "uova",
+          "quantita": 15,
+          "unita": "pz"
+        },
+        {
+          "nome": "burro",
+          "quantita": 20,
+          "unita": "g"
+        },
+        {
+          "nome": "parmigiano grattugiato",
+          "quantita": 200,
+          "unita": "g"
+        },
+        {
+          "nome": "sale",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        },
+        {
+          "nome": "pepe",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        }
+      ],
+      "preparazione": [
+        "Cuocere i maccheroni e condirli con un sugo veloce di cipolla soffritta e passata di pomodoro, aggiungendo burro, parmigiano e pepe.",
+        "Unire le uova sbattute con formaggio, sale e pepe alla pasta intiepidita.",
+        "Cuocere in una padella grande unta d'olio per circa 30 minuti a fuoco basso con coperchio, girare e cuocere altri 30 minuti."
+      ]
+    },
+    {
+      "id": "campania-past-e-llesse",
+      "titolo": "Past'e'llesse",
+      "porzioni_base": 4,
+      "tag": {
+        "regione": "Campania",
+        "stile": "cucina povera",
+        "categoria": "primo"
+      },
+      "ingredienti": [
+        {
+          "nome": "castagne lesse",
+          "quantita": 200,
+          "unita": "g"
+        },
+        {
+          "nome": "pasta corta (tubettoni o ditaloni)",
+          "quantita": 300,
+          "unita": "g"
+        },
+        {
+          "nome": "pancetta",
+          "quantita": 100,
+          "unita": "g"
+        },
+        {
+          "nome": "aglio",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        },
+        {
+          "nome": "olio extravergine d'oliva",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        },
+        {
+          "nome": "peperoncino",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        },
+        {
+          "nome": "sale",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        }
+      ],
+      "preparazione": [
+        "Soffriggere aglio, peperoncino e pancetta a dadini nell'olio extravergine, poi aggiungere le castagne lesse e insaporire a fuoco lento.",
+        "Cuocere la pasta al dente, scolarla e saltarla in padella con castagne e pancetta."
+      ]
+    },
+    {
+      "id": "campania-casatiello",
+      "titolo": "Casatiello",
+      "porzioni_base": 8,
+      "tag": {
+        "regione": "Campania",
+        "stile": "cucina povera",
+        "categoria": "lievitato"
+      },
+      "ingredienti": [
+        {
+          "nome": "farina 00",
+          "quantita": 600,
+          "unita": "g"
+        },
+        {
+          "nome": "lievito di birra",
+          "quantita": 12,
+          "unita": "g"
+        },
+        {
+          "nome": "strutto",
+          "quantita": 150,
+          "unita": "g"
+        },
+        {
+          "nome": "salumi misti (salame, cotto, pancetta)",
+          "quantita": 400,
+          "unita": "g"
+        },
+        {
+          "nome": "formaggi misti (provolone, fontina)",
+          "quantita": 400,
+          "unita": "g"
+        },
+        {
+          "nome": "pecorino",
+          "quantita": 70,
+          "unita": "g"
+        },
+        {
+          "nome": "uova",
+          "quantita": 4,
+          "unita": "pz"
+        },
+        {
+          "nome": "sale",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        },
+        {
+          "nome": "pepe",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        }
+      ],
+      "preparazione": [
+        "Impastare farina, lievito sciolto in 300 ml di acqua tiepida, strutto, sale, pepe e pecorino; far lievitare 1 ora.",
+        "Stendere l'impasto (tenendo da parte un po' di pasta per le striscioline), farcire con salumi e formaggi a dadini e arrotolare.",
+        "Sistemare in uno stampo da 32 cm unto di strutto, far lievitare 3 ore o tutta la notte, incastonare le uova intere fermandole con le striscioline e infornare a 160°C per 1 ora."
+      ]
+    },
+    {
+      "id": "campania-alici-indorate-e-fritte",
+      "titolo": "Alici indorate e fritte",
+      "porzioni_base": 4,
+      "tag": {
+        "regione": "Campania",
+        "stile": "cucina povera",
+        "categoria": "secondo"
+      },
+      "ingredienti": [
+        {
+          "nome": "alici",
+          "quantita": 500,
+          "unita": "g"
+        },
+        {
+          "nome": "uova",
+          "quantita": 2,
+          "unita": "pz"
+        },
+        {
+          "nome": "farina",
+          "quantita": 50,
+          "unita": "g"
+        },
+        {
+          "nome": "olio di arachidi",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        },
+        {
+          "nome": "sale",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        },
+        {
+          "nome": "pepe",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        }
+      ],
+      "preparazione": [
+        "Pulire le alici aprendole a libro senza lisca, lavarle e asciugarle.",
+        "Passarle nella farina e poi nell'uovo sbattuto con sale e pepe, quindi friggerle in olio di arachidi caldo fino a doratura."
+      ]
+    },
+    {
+      "id": "emilia-romagna-calzagatti",
+      "titolo": "Calzagatti",
+      "porzioni_base": 4,
+      "tag": {
+        "regione": "Emilia-Romagna",
+        "stile": "cucina povera",
+        "categoria": "primo"
+      },
+      "ingredienti": [
+        {
+          "nome": "farina da polenta",
+          "quantita": 400,
+          "unita": "g"
+        },
+        {
+          "nome": "fagioli borlotti secchi",
+          "quantita": 300,
+          "unita": "g"
+        },
+        {
+          "nome": "pomodori pelati",
+          "quantita": 300,
+          "unita": "g"
+        },
+        {
+          "nome": "pancetta o lardo",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        },
+        {
+          "nome": "cipolla bianca",
+          "quantita": 0.5,
+          "unita": "pz"
+        },
+        {
+          "nome": "burro",
+          "quantita": 2,
+          "unita": "noci"
+        },
+        {
+          "nome": "sale",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        },
+        {
+          "nome": "pepe",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        }
+      ],
+      "preparazione": [
+        "Ammollare i fagioli la sera prima e lessarli conservando l'acqua di cottura.",
+        "Preparare un soffritto con burro, pancetta o lardo e cipolla, aggiungere i pelati e dopo 10 minuti i fagioli scolati; cuocere 30 minuti.",
+        "Con l'acqua dei fagioli cuocere la polenta per 30 minuti, poi unire la salsa ai fagioli e proseguire per altri 15 minuti."
+      ]
+    },
+    {
+      "id": "emilia-romagna-borlenghi",
+      "titolo": "Borlenghi",
+      "porzioni_base": 4,
+      "tag": {
+        "regione": "Emilia-Romagna",
+        "stile": "cucina povera",
+        "categoria": "antipasto"
+      },
+      "ingredienti": [
+        {
+          "nome": "farina bianca",
+          "quantita": 300,
+          "unita": "g"
+        },
+        {
+          "nome": "cotenna di maiale",
+          "quantita": 1,
+          "unita": "pz"
+        },
+        {
+          "nome": "lardo",
+          "quantita": 100,
+          "unita": "g"
+        },
+        {
+          "nome": "aglio",
+          "quantita": 1,
+          "unita": "spicchio"
+        },
+        {
+          "nome": "rosmarino",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        },
+        {
+          "nome": "parmigiano grattugiato",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        },
+        {
+          "nome": "sale",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        }
+      ],
+      "preparazione": [
+        "Preparare una pastella liquida con farina, acqua e sale; tritare aglio e rosmarino e mescolarli al lardo.",
+        "Ungere una padella calda con la cotenna, versare un mestolo di pastella sottile, cuocere dai due lati, farcire con il trito e parmigiano."
+      ]
+    },
+    {
+      "id": "emilia-romagna-passatelli-asciutti",
+      "titolo": "Passatelli asciutti con pesto e pomodorini",
+      "porzioni_base": 4,
+      "tag": {
+        "regione": "Emilia-Romagna",
+        "stile": "cucina povera",
+        "categoria": "primo"
+      },
+      "ingredienti": [
+        {
+          "nome": "parmigiano reggiano",
+          "quantita": 140,
+          "unita": "g"
+        },
+        {
+          "nome": "pane grattugiato",
+          "quantita": 140,
+          "unita": "g"
+        },
+        {
+          "nome": "farina 00",
+          "quantita": 1,
+          "unita": "cucchiaio"
+        },
+        {
+          "nome": "uova medie",
+          "quantita": 4,
+          "unita": "pz"
+        },
+        {
+          "nome": "noce moscata",
+          "quantita": null,
+          "unita": null,
+          "nota": "1 pizzico"
+        },
+        {
+          "nome": "scorza di limone grattugiata",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        },
+        {
+          "nome": "aglio",
+          "quantita": 1,
+          "unita": "spicchio"
+        },
+        {
+          "nome": "prezzemolo tritato",
+          "quantita": 1,
+          "unita": "cucchiaino"
+        },
+        {
+          "nome": "pesto",
+          "quantita": 3,
+          "unita": "cucchiai"
+        },
+        {
+          "nome": "pomodori datterini",
+          "quantita": 12,
+          "unita": "pz"
+        },
+        {
+          "nome": "olio extravergine d'oliva",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        },
+        {
+          "nome": "sale",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        }
+      ],
+      "preparazione": [
+        "Impastare pangrattato, parmigiano, farina, uova, scorza di limone e noce moscata e far riposare al fresco per 1 ora.",
+        "Soffriggere aglio e olio, unire i datterini a metà, prezzemolo e pesto.",
+        "Formare i passatelli con lo schiacciapatate a fori grossi direttamente nell'acqua bollente, scolarli appena salgono a galla e mantecarli in padella."
+      ]
+    },
+    {
+      "id": "emilia-romagna-brodetto-anguilla-verza",
+      "titolo": "Brodetto di anguilla con verza",
+      "porzioni_base": 6,
+      "tag": {
+        "regione": "Emilia-Romagna",
+        "stile": "cucina povera",
+        "categoria": "secondo"
+      },
+      "ingredienti": [
+        {
+          "nome": "anguille",
+          "quantita": 1200,
+          "unita": "g"
+        },
+        {
+          "nome": "cavolo verza",
+          "quantita": 1500,
+          "unita": "g"
+        },
+        {
+          "nome": "sale",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        },
+        {
+          "nome": "pepe",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        }
+      ],
+      "preparazione": [
+        "Sbollentare per 5 minuti le foglie intere di verza conservando l'acqua di cottura; tagliare le anguille pulite a pezzi di 7 cm.",
+        "Foderare un tegame con foglie di verza, disporre l'anguilla, salare, pepare, coprire con altre foglie e bagnare con l'acqua della verza.",
+        "Cuocere a fuoco lento per circa 30 minuti e servire con polenta."
+      ]
+    },
+    {
+      "id": "friuli-minestra-de-bobici",
+      "titolo": "Minestra de bobici",
+      "porzioni_base": 4,
+      "tag": {
+        "regione": "Friuli-Venezia Giulia",
+        "stile": "cucina povera",
+        "categoria": "primo"
+      },
+      "ingredienti": [
+        {
+          "nome": "chicchi di granturco",
+          "quantita": 500,
+          "unita": "g"
+        },
+        {
+          "nome": "fagioli freschi",
+          "quantita": 300,
+          "unita": "g"
+        },
+        {
+          "nome": "patate medie",
+          "quantita": 3,
+          "unita": "pz"
+        },
+        {
+          "nome": "concentrato di pomodoro",
+          "quantita": 1,
+          "unita": "cucchiaio"
+        },
+        {
+          "nome": "prosciutto crudo con cotenna",
+          "quantita": 1,
+          "unita": "pezzo"
+        },
+        {
+          "nome": "soffritto misto (carota, cipolla, sedano, basilico)",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        }
+      ],
+      "preparazione": [
+        "Ammollare il mais per due giorni in acqua in frigo, poi lessarlo per 2 ore; aggiungere i fagioli e cuocere un'altra ora.",
+        "In una pentola di coccio far andare il soffritto con il prosciutto, unire mais, fagioli, concentrato di pomodoro e patate a pezzi.",
+        "Cuocere coperto a fuoco basso finché le patate sono tenere."
+      ]
+    },
+    {
+      "id": "friuli-frico-friulano",
+      "titolo": "Frico friulano",
+      "porzioni_base": 4,
+      "tag": {
+        "regione": "Friuli-Venezia Giulia",
+        "stile": "cucina povera",
+        "categoria": "secondo"
+      },
+      "ingredienti": [
+        {
+          "nome": "patate",
+          "quantita": 400,
+          "unita": "g"
+        },
+        {
+          "nome": "formaggio Montasio",
+          "quantita": 400,
+          "unita": "g"
+        },
+        {
+          "nome": "cipolla",
+          "quantita": 1,
+          "unita": "pz"
+        },
+        {
+          "nome": "olio extravergine d'oliva",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        },
+        {
+          "nome": "sale",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        },
+        {
+          "nome": "pepe",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        }
+      ],
+      "preparazione": [
+        "Affettare la cipolla e grattugiare a fori larghi sia le patate sbucciate che il Montasio.",
+        "Cuocere patate e cipolla in padella con poco olio per 10 minuti, aggiungere il formaggio, sale e pepe e mescolare per 20 minuti a fuoco dolce.",
+        "Trasferire il composto in una padella bassa unta d'olio e rosolare formando la crosticina su entrambi i lati."
+      ]
+    },
+    {
+      "id": "friuli-boreto-a-la-graisana",
+      "titolo": "Boreto a la Graisana",
+      "porzioni_base": 4,
+      "tag": {
+        "regione": "Friuli-Venezia Giulia",
+        "stile": "cucina povera",
+        "categoria": "secondo"
+      },
+      "ingredienti": [
+        {
+          "nome": "pesce misto",
+          "quantita": 1000,
+          "unita": "g"
+        },
+        {
+          "nome": "olio extravergine d'oliva",
+          "quantita": 5,
+          "unita": "cucchiai"
+        },
+        {
+          "nome": "aglio",
+          "quantita": 2,
+          "unita": "spicchi"
+        },
+        {
+          "nome": "aceto di vino bianco",
+          "quantita": 0.5,
+          "unita": "bicchiere"
+        },
+        {
+          "nome": "pepe nero",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        },
+        {
+          "nome": "sale",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        }
+      ],
+      "preparazione": [
+        "Insaporire l'olio con l'aglio, aggiungere il pesce misto, sale, abbondante pepe nero e sfumare con l'aceto.",
+        "Coprire con 1 litro d'acqua e cuocere fino a ottenere un intingolo denso da servire con polenta bianca."
+      ]
+    },
+    {
+      "id": "friuli-radicchio-con-le-cicciole",
+      "titolo": "Radicchio con le cicciole",
+      "porzioni_base": 4,
+      "tag": {
+        "regione": "Friuli-Venezia Giulia",
+        "stile": "cucina povera",
+        "categoria": "contorno"
+      },
+      "ingredienti": [
+        {
+          "nome": "radicchio",
+          "quantita": 2,
+          "unita": "cespi"
+        },
+        {
+          "nome": "cicciole (lardo di maiale)",
+          "quantita": 100,
+          "unita": "g"
+        },
+        {
+          "nome": "olio extravergine d'oliva",
+          "quantita": 3,
+          "unita": "cucchiai"
+        },
+        {
+          "nome": "aceto",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        }
+      ],
+      "preparazione": [
+        "Pulire e asciugare il radicchio e condirlo con olio e aceto.",
+        "Rosolare i pezzetti di lardo in padella per 5 minuti finché sono croccanti e versarli bollenti sul radicchio."
+      ]
+    },
+    {
+      "id": "lazio-frittata-alla-burina",
+      "titolo": "Frittata alla burina",
+      "porzioni_base": 4,
+      "tag": {
+        "regione": "Lazio",
+        "stile": "cucina povera",
+        "categoria": "secondo"
+      },
+      "ingredienti": [
+        {
+          "nome": "uova",
+          "quantita": 4,
+          "unita": "pz"
+        },
+        {
+          "nome": "lattuga romana",
+          "quantita": 100,
+          "unita": "g"
+        },
+        {
+          "nome": "pecorino",
+          "quantita": 2,
+          "unita": "cucchiai"
+        },
+        {
+          "nome": "olio d'oliva",
+          "quantita": 2,
+          "unita": "cucchiai"
+        },
+        {
+          "nome": "sale",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        },
+        {
+          "nome": "pepe",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        }
+      ],
+      "preparazione": [
+        "Tagliare a rondelle sottili la parte interna della lattuga romana.",
+        "Sbattere le uova con pecorino, sale e pepe, unire la lattuga e cuocere la frittata in padella con olio da entrambi i lati."
+      ]
+    },
+    {
+      "id": "lazio-minestra-pane-sotto",
+      "titolo": "Minestra pane sotto",
+      "porzioni_base": 4,
+      "tag": {
+        "regione": "Lazio",
+        "stile": "cucina povera",
+        "categoria": "primo"
+      },
+      "ingredienti": [
+        {
+          "nome": "brodo vegetale",
+          "quantita": 1000,
+          "unita": "ml"
+        },
+        {
+          "nome": "pane casereccio raffermo",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        },
+        {
+          "nome": "bietola",
+          "quantita": 500,
+          "unita": "g"
+        },
+        {
+          "nome": "cicoria",
+          "quantita": 500,
+          "unita": "g"
+        },
+        {
+          "nome": "fagioli",
+          "quantita": 600,
+          "unita": "g"
+        },
+        {
+          "nome": "cotiche",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        },
+        {
+          "nome": "cipolla",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        },
+        {
+          "nome": "aglio",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        },
+        {
+          "nome": "peperoncino",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        },
+        {
+          "nome": "olio extravergine d'oliva",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        },
+        {
+          "nome": "sale",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        }
+      ],
+      "preparazione": [
+        "Ammollare i fagioli per 12 ore e lessarli con le cotiche; lessare cicoria e bietola e ripassarle in padella con olio, aglio, cipolla e peperoncino.",
+        "Unire fagioli, cotiche e verdure nel brodo vegetale e cuocere per 20 minuti.",
+        "Alternare in una ciotola di coccio strati di pane raffermo e minestra, lasciando riposare al caldo per 30 minuti."
+      ]
+    },
+    {
+      "id": "lazio-ciumacata",
+      "titolo": "Ciumacata (lumache alla romana)",
+      "porzioni_base": 4,
+      "tag": {
+        "regione": "Lazio",
+        "stile": "cucina povera",
+        "categoria": "secondo"
+      },
+      "ingredienti": [
+        {
+          "nome": "lumache",
+          "quantita": 600,
+          "unita": "g"
+        },
+        {
+          "nome": "pomodori pelati",
+          "quantita": 500,
+          "unita": "g"
+        },
+        {
+          "nome": "filetti d'acciuga",
+          "quantita": 4,
+          "unita": "pz"
+        },
+        {
+          "nome": "aglio",
+          "quantita": 2,
+          "unita": "spicchi"
+        },
+        {
+          "nome": "peperoncino piccante",
+          "quantita": 1,
+          "unita": "pz"
+        },
+        {
+          "nome": "mentuccia",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        },
+        {
+          "nome": "olio extravergine d'oliva",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        },
+        {
+          "nome": "sale",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        },
+        {
+          "nome": "pepe",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        }
+      ],
+      "preparazione": [
+        "Spurgare e lavare accuratamente le lumache, poi bollirle lentamente.",
+        "Preparare un sugo con pomodoro, mentuccia, aglio, olio, pepe e acciughe, unirvi le lumache e servire con pane casereccio."
+      ]
+    },
+    {
+      "id": "lazio-pasta-cacio-e-pepe",
+      "titolo": "Pasta cacio e pepe",
+      "porzioni_base": 6,
+      "tag": {
+        "regione": "Lazio",
+        "stile": "cucina povera",
+        "categoria": "primo"
+      },
+      "ingredienti": [
+        {
+          "nome": "pasta",
+          "quantita": 600,
+          "unita": "g"
+        },
+        {
+          "nome": "pecorino romano semistagionato grattugiato",
+          "quantita": 300,
+          "unita": "g"
+        },
+        {
+          "nome": "pepe nero",
+          "quantita": 3,
+          "unita": "cucchiaini"
+        },
+        {
+          "nome": "sale",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        }
+      ],
+      "preparazione": [
+        "Mettere in una terrina capiente il pecorino grattugiato e il pepe nero macinato al momento.",
+        "Cuocere la pasta al dente in acqua salata, trasferirla nella terrina con un mestolo scarso di acqua di cottura e mescolare velocemente fino a creare una crema."
+      ]
+    },
+    {
+      "id": "liguria-la-farinata",
+      "titolo": "La farinata",
+      "porzioni_base": 10,
+      "tag": {
+        "regione": "Liguria",
+        "stile": "cucina povera",
+        "categoria": "antipasto"
+      },
+      "ingredienti": [
+        {
+          "nome": "farina di ceci",
+          "quantita": 250,
+          "unita": "g"
+        },
+        {
+          "nome": "olio extravergine d'oliva",
+          "quantita": 3,
+          "unita": "cucchiai"
+        },
+        {
+          "nome": "rosmarino",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        },
+        {
+          "nome": "sale",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        }
+      ],
+      "preparazione": [
+        "Diluire la farina di ceci con 1,5 litri di acqua fredda sciogliendo i grumi, salare e far riposare almeno 3 ore.",
+        "Schiumare, mescolare con 3 cucchiai d'olio, versare in una teglia bassa unta (max 2 cm), cospargere di rosmarino e infornare a 200°C per 20-30 minuti."
+      ]
+    },
+    {
+      "id": "liguria-mesciua",
+      "titolo": "Mesciua",
+      "porzioni_base": 10,
+      "tag": {
+        "regione": "Liguria",
+        "stile": "cucina povera",
+        "categoria": "primo"
+      },
+      "ingredienti": [
+        {
+          "nome": "ceci secchi",
+          "quantita": 1000,
+          "unita": "g"
+        },
+        {
+          "nome": "fagioli secchi",
+          "quantita": 1000,
+          "unita": "g"
+        },
+        {
+          "nome": "farro",
+          "quantita": 300,
+          "unita": "g"
+        },
+        {
+          "nome": "bicarbonato",
+          "quantita": 1,
+          "unita": "cucchiaino"
+        },
+        {
+          "nome": "olio d'oliva",
+          "quantita": 100,
+          "unita": "ml"
+        },
+        {
+          "nome": "sale",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        },
+        {
+          "nome": "pepe",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        }
+      ],
+      "preparazione": [
+        "Ammollare separatamente per una notte farro, ceci (con bicarbonato) e fagioli.",
+        "Cuocere ceci e farro insieme in 2 l di acqua salata per circa 3 ore; cuocere i fagioli a parte per 2 ore e unirli poi con il loro brodo per altri 15 minuti.",
+        "Servire con olio d'oliva e pepe nero macinato."
+      ]
+    },
+    {
+      "id": "liguria-condiglione",
+      "titolo": "Condiglione-Condijon",
+      "porzioni_base": 6,
+      "tag": {
+        "regione": "Liguria",
+        "stile": "cucina povera",
+        "categoria": "piatto unico"
+      },
+      "ingredienti": [
+        {
+          "nome": "pomodori non troppo maturi",
+          "quantita": 2000,
+          "unita": "g"
+        },
+        {
+          "nome": "peperone giallo",
+          "quantita": 0.5,
+          "unita": "pz"
+        },
+        {
+          "nome": "cetriolo",
+          "quantita": 1,
+          "unita": "pz"
+        },
+        {
+          "nome": "cipolline",
+          "quantita": 2,
+          "unita": "pz"
+        },
+        {
+          "nome": "aglio",
+          "quantita": 3,
+          "unita": "spicchi"
+        },
+        {
+          "nome": "basilico",
+          "quantita": 6,
+          "unita": "foglie"
+        },
+        {
+          "nome": "origano",
+          "quantita": 1,
+          "unita": "cucchiaino"
+        },
+        {
+          "nome": "olive nere snocciolate",
+          "quantita": 1,
+          "unita": "manciata"
+        },
+        {
+          "nome": "ventresca di tonno",
+          "quantita": 50,
+          "unita": "g"
+        },
+        {
+          "nome": "uovo sodo",
+          "quantita": 1,
+          "unita": "pz"
+        },
+        {
+          "nome": "acciughe",
+          "quantita": 2,
+          "unita": "pz"
+        },
+        {
+          "nome": "olio d'oliva",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        },
+        {
+          "nome": "sale",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        },
+        {
+          "nome": "pepe",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        }
+      ],
+      "preparazione": [
+        "Affettare pomodori, cetriolo, peperone e cipolline; unire basilico tritato, origano, acciughe diliscate e spicchi d'aglio interi.",
+        "Aggiungere l'uovo a pezzi, le olive nere e la ventresca di tonno, condire con sale, pepe e olio d'oliva e servire."
+      ]
+    },
+    {
+      "id": "liguria-pizza-dell-andrea-sardenea",
+      "titolo": "Pizza dell'Andrea-Sardenea",
+      "porzioni_base": 6,
+      "tag": {
+        "regione": "Liguria",
+        "stile": "cucina povera",
+        "categoria": "lievitato"
+      },
+      "ingredienti": [
+        {
+          "nome": "farina",
+          "quantita": 600,
+          "unita": "g"
+        },
+        {
+          "nome": "lievito di birra",
+          "quantita": 30,
+          "unita": "g"
+        },
+        {
+          "nome": "cipolline",
+          "quantita": 2,
+          "unita": "pz"
+        },
+        {
+          "nome": "pomodori maturi",
+          "quantita": 1000,
+          "unita": "g"
+        },
+        {
+          "nome": "acciughe salate",
+          "quantita": 100,
+          "unita": "g"
+        },
+        {
+          "nome": "basilico",
+          "quantita": 2,
+          "unita": "foglie"
+        },
+        {
+          "nome": "olive nere in salamoia",
+          "quantita": 12,
+          "unita": "pz"
+        },
+        {
+          "nome": "aglio",
+          "quantita": 2,
+          "unita": "spicchi"
+        },
+        {
+          "nome": "olio d'oliva",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        },
+        {
+          "nome": "sale",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        }
+      ],
+      "preparazione": [
+        "Impastare farina, lievito sciolto in acqua tiepida, 4 cucchiaiate d'olio e sale; far lievitare per 2 ore.",
+        "Cuocere per mezz'ora le cipolline soffritte con i pomodori pelati a pezzi, poi unire le acciughe diliscate e tritate.",
+        "Stendere la pasta in teglia unta, distribuire salsa, basilico, olive, aglio a fettine e olio e cuocere a 240°C per circa 30 minuti."
+      ]
+    },
+    {
+      "id": "lombardia-zuppa-di-cipolle",
+      "titolo": "Zuppa di cipolle con croste di formaggio",
+      "porzioni_base": 2,
+      "tag": {
+        "regione": "Lombardia",
+        "stile": "cucina povera",
+        "categoria": "primo"
+      },
+      "ingredienti": [
+        {
+          "nome": "cipolle bianche",
+          "quantita": 250,
+          "unita": "g"
+        },
+        {
+          "nome": "brodo vegetale",
+          "quantita": 1,
+          "unita": "tazza"
+        },
+        {
+          "nome": "burro",
+          "quantita": 30,
+          "unita": "g"
+        },
+        {
+          "nome": "vino bianco",
+          "quantita": 0.25,
+          "unita": "bicchiere"
+        },
+        {
+          "nome": "origano",
+          "quantita": 1,
+          "unita": "cucchiaio"
+        },
+        {
+          "nome": "croste di Grana Padano",
+          "quantita": 2,
+          "unita": "pz"
+        },
+        {
+          "nome": "Grana Padano grattugiato",
+          "quantita": 2,
+          "unita": "cucchiai"
+        },
+        {
+          "nome": "pane raffermo",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        },
+        {
+          "nome": "sale",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        },
+        {
+          "nome": "pepe",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        }
+      ],
+      "preparazione": [
+        "Dorare le cipolle affettate finemente nel burro a fiamma dolce per 15 minuti.",
+        "Unire brodo vegetale, 5 tazze d'acqua, origano, sale e pepe e sobbollire per 20 minuti; sfumare col vino bianco.",
+        "Versare in pirofila con fette di pane, croste di Grana e formaggio grattugiato e gratinare a 220°C."
+      ]
+    },
+    {
+      "id": "lombardia-mondeghili",
+      "titolo": "Mondeghili",
+      "porzioni_base": 4,
+      "tag": {
+        "regione": "Lombardia",
+        "stile": "cucina povera",
+        "categoria": "secondo"
+      },
+      "ingredienti": [
+        {
+          "nome": "avanzi di carne lessata",
+          "quantita": 300,
+          "unita": "g"
+        },
+        {
+          "nome": "uovo",
+          "quantita": 1,
+          "unita": "pz"
+        },
+        {
+          "nome": "mollica di rosetta di pane",
+          "quantita": 1,
+          "unita": "pz"
+        },
+        {
+          "nome": "latte",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        },
+        {
+          "nome": "prezzemolo tritato",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        },
+        {
+          "nome": "scorza di limone",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        },
+        {
+          "nome": "burro",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        },
+        {
+          "nome": "sale",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        }
+      ],
+      "preparazione": [
+        "Impastare la carne tritata con uovo, mollica ammollata nel latte e strizzata, prezzemolo, scorza di limone e sale.",
+        "Formare polpette schiacciate grandi come una noce, impanarle e friggerle nel burro imbiondito."
+      ]
+    },
+    {
+      "id": "lombardia-risotto-con-la-zucca",
+      "titolo": "Risotto con la zucca",
+      "porzioni_base": 4,
+      "tag": {
+        "regione": "Lombardia",
+        "stile": "cucina povera",
+        "categoria": "primo"
+      },
+      "ingredienti": [
+        {
+          "nome": "zucca da pulire",
+          "quantita": 600,
+          "unita": "g"
+        },
+        {
+          "nome": "brodo vegetale",
+          "quantita": 700,
+          "unita": "ml"
+        },
+        {
+          "nome": "riso da risotti",
+          "quantita": 300,
+          "unita": "g"
+        },
+        {
+          "nome": "panna da cucina",
+          "quantita": 100,
+          "unita": "ml"
+        },
+        {
+          "nome": "cipolla",
+          "quantita": 30,
+          "unita": "g"
+        },
+        {
+          "nome": "vino bianco secco",
+          "quantita": 150,
+          "unita": "ml"
+        },
+        {
+          "nome": "olio extravergine d'oliva",
+          "quantita": 3,
+          "unita": "cucchiai"
+        },
+        {
+          "nome": "burro",
+          "quantita": 10,
+          "unita": "g"
+        },
+        {
+          "nome": "parmigiano grattugiato",
+          "quantita": 80,
+          "unita": "g"
+        },
+        {
+          "nome": "prezzemolo tritato",
+          "quantita": 1,
+          "unita": "cucchiaio"
+        },
+        {
+          "nome": "sale",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        },
+        {
+          "nome": "pepe",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        }
+      ],
+      "preparazione": [
+        "Appassire la cipolla nell'olio, tostare il riso per 5 minuti e sfumare con il vino bianco.",
+        "Cuocere aggiungendo brodo bollente un mestolo alla volta; a metà cottura unire la zucca a dadini piccoli.",
+        "Mantecare a fine cottura con panna, burro, prezzemolo, sale, pepe e parmigiano."
+      ]
+    },
+    {
+      "id": "lombardia-asparagi-alla-milanese",
+      "titolo": "Asparagi alla milanese",
+      "porzioni_base": 4,
+      "tag": {
+        "regione": "Lombardia",
+        "stile": "cucina povera",
+        "categoria": "secondo"
+      },
+      "ingredienti": [
+        {
+          "nome": "asparagi",
+          "quantita": 1600,
+          "unita": "g"
+        },
+        {
+          "nome": "uova",
+          "quantita": 4,
+          "unita": "pz"
+        },
+        {
+          "nome": "parmigiano reggiano grattugiato",
+          "quantita": 4,
+          "unita": "cucchiai"
+        },
+        {
+          "nome": "burro",
+          "quantita": 15,
+          "unita": "g"
+        },
+        {
+          "nome": "pepe nero",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        }
+      ],
+      "preparazione": [
+        "Cuocere gli asparagi puliti in piedi in acqua bollente lasciando fuori le punte.",
+        "Disporli a raggiera sui piatti, coprire con le uova cotte al tegamino nel burro e spolverizzare con parmigiano e pepe."
+      ]
+    },
+    {
+      "id": "lombardia-chisciol",
+      "titolo": "Chisciöl",
+      "porzioni_base": 4,
+      "tag": {
+        "regione": "Lombardia",
+        "stile": "cucina povera",
+        "categoria": "secondo"
+      },
+      "ingredienti": [
+        {
+          "nome": "farina di grano saraceno",
+          "quantita": 300,
+          "unita": "g"
+        },
+        {
+          "nome": "farina bianca",
+          "quantita": 200,
+          "unita": "g"
+        },
+        {
+          "nome": "formaggio Casera",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        },
+        {
+          "nome": "grappa",
+          "quantita": null,
+          "unita": null,
+          "nota": "un po'"
+        },
+        {
+          "nome": "strutto di maiale",
+          "quantita": 1,
+          "unita": "cucchiaio"
+        },
+        {
+          "nome": "sale",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        }
+      ],
+      "preparazione": [
+        "Preparare una pastella con 3 parti di farina di grano saraceno, 2 di farina bianca, acqua, grappa e sale.",
+        "Sciogliere lo strutto in padella di ferro, versare uno strato di pastella, adagiare fettine di formaggio Casera, coprire con altra pastella e cuocere 10 minuti per lato."
+      ]
+    },
+    {
+      "id": "marche-gnocchi-di-tritello",
+      "titolo": "Gnocchi di tritello",
+      "porzioni_base": 4,
+      "tag": {
+        "regione": "Marche",
+        "stile": "cucina povera",
+        "categoria": "primo"
+      },
+      "ingredienti": [
+        {
+          "nome": "farina bianca",
+          "quantita": 500,
+          "unita": "g"
+        },
+        {
+          "nome": "tritello (farina integrale)",
+          "quantita": 500,
+          "unita": "g"
+        },
+        {
+          "nome": "sale",
+          "quantita": 1,
+          "unita": "cucchiaio"
+        },
+        {
+          "nome": "aglio",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        },
+        {
+          "nome": "olio d'oliva",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        },
+        {
+          "nome": "peperoncino",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        },
+        {
+          "nome": "pomodoro",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        }
+      ],
+      "preparazione": [
+        "Impastare le due farine con sale e acqua bollente fino a ottenere un composto morbido, formare cilindri di 1 cm e tagliarli a gnocchetti.",
+        "Lessare in acqua bollente, scolare a galla e condire con sugo di aglio, olio, peperoncino e pomodoro."
+      ]
+    },
+    {
+      "id": "marche-olive-ascolane-ripiene",
+      "titolo": "Olive ascolane ripiene",
+      "porzioni_base": 6,
+      "tag": {
+        "regione": "Marche",
+        "stile": "cucina povera",
+        "categoria": "antipasto"
+      },
+      "ingredienti": [
+        {
+          "nome": "olive verdi",
+          "quantita": 1000,
+          "unita": "g"
+        },
+        {
+          "nome": "polpa di vitello macinata",
+          "quantita": 200,
+          "unita": "g"
+        },
+        {
+          "nome": "uova",
+          "quantita": 5,
+          "unita": "pz"
+        },
+        {
+          "nome": "spezie (noce moscata, pepe, cannella)",
+          "quantita": null,
+          "unita": null,
+          "nota": "1 pizzico"
+        },
+        {
+          "nome": "farina",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        },
+        {
+          "nome": "pangrattato",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        },
+        {
+          "nome": "olio extravergine d'oliva",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        }
+      ],
+      "preparazione": [
+        "Snocciolare le olive e tenerle in acqua leggermente salata; impastare la carne macinata con 2 uova e le spezie.",
+        "Farcire le olive, passarle in farina, 3 uova sbattute e pangrattato e friggere in olio caldo fino a doratura."
+      ]
+    },
+    {
+      "id": "marche-piconcini-marchigiani",
+      "titolo": "Piconcini marchigiani",
+      "porzioni_base": 4,
+      "tag": {
+        "regione": "Marche",
+        "stile": "cucina povera",
+        "categoria": "antipasto"
+      },
+      "ingredienti": [
+        {
+          "nome": "farina",
+          "quantita": 300,
+          "unita": "g"
+        },
+        {
+          "nome": "burro",
+          "quantita": 100,
+          "unita": "g"
+        },
+        {
+          "nome": "uova",
+          "quantita": 3,
+          "unita": "pz"
+        },
+        {
+          "nome": "formaggio grattugiato",
+          "quantita": 150,
+          "unita": "g"
+        },
+        {
+          "nome": "latte",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        },
+        {
+          "nome": "sale",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        }
+      ],
+      "preparazione": [
+        "Impastare farina, 1 uovo, burro ammorbidito, 2-3 cucchiai di latte e sale; far riposare in frigo 20 minuti.",
+        "Stendere la sfoglia, ricavare dischetti da 5 cm, farcirli con 2 uova sbattute e formaggio grattugiato e richiudere a mezzaluna.",
+        "Spennellare con latte e cuocere in forno a 180°C per circa 20 minuti."
+      ]
+    },
+    {
+      "id": "marche-frascarelli",
+      "titolo": "Frascarelli",
+      "porzioni_base": 4,
+      "tag": {
+        "regione": "Marche",
+        "stile": "cucina povera",
+        "categoria": "primo"
+      },
+      "ingredienti": [
+        {
+          "nome": "farina di grano",
+          "quantita": 300,
+          "unita": "g"
+        },
+        {
+          "nome": "pancetta",
+          "quantita": 50,
+          "unita": "g"
+        },
+        {
+          "nome": "cipolla",
+          "quantita": 1,
+          "unita": "pz"
+        },
+        {
+          "nome": "conserva di pomodoro",
+          "quantita": 1,
+          "unita": "cucchiaio"
+        },
+        {
+          "nome": "pecorino",
+          "quantita": 50,
+          "unita": "g"
+        },
+        {
+          "nome": "olio d'oliva",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        },
+        {
+          "nome": "sale",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        },
+        {
+          "nome": "pepe",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        }
+      ],
+      "preparazione": [
+        "Versare la farina in acqua bollente salata aggiungendo pallottoline di farina bagnata con poca acqua e cuocere per circa 30 minuti.",
+        "Condire con un sugo veloce di pancetta, cipolla e conserva di pomodoro e spolverizzare con pecorino."
+      ]
+    },
+    {
+      "id": "molise-sedano-alla-molisana",
+      "titolo": "Sedano alla molisana",
+      "porzioni_base": 4,
+      "tag": {
+        "regione": "Molise",
+        "stile": "cucina povera",
+        "categoria": "contorno"
+      },
+      "ingredienti": [
+        {
+          "nome": "sedano verde",
+          "quantita": 1,
+          "unita": "pz"
+        },
+        {
+          "nome": "olive nere",
+          "quantita": 100,
+          "unita": "g"
+        },
+        {
+          "nome": "cipollotti",
+          "quantita": 8,
+          "unita": "pz"
+        },
+        {
+          "nome": "pangrattato",
+          "quantita": 3,
+          "unita": "cucchiai"
+        },
+        {
+          "nome": "olio d'oliva",
+          "quantita": 2,
+          "unita": "cucchiai"
+        },
+        {
+          "nome": "sale",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        },
+        {
+          "nome": "pepe",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        }
+      ],
+      "preparazione": [
+        "Lessare il sedano a tocchetti per 10 minuti in acqua salata; appassire i cipollotti affettati nell'olio con poca acqua.",
+        "Disporre il sedano in pirofila unta, coprire con cipollotti, olive snocciolate e pangrattato e gratinare a 200°C per 15 minuti."
+      ]
+    },
+    {
+      "id": "molise-affunnatielle",
+      "titolo": "Affunnatielle",
+      "porzioni_base": 4,
+      "tag": {
+        "regione": "Molise",
+        "stile": "cucina povera",
+        "categoria": "secondo"
+      },
+      "ingredienti": [
+        {
+          "nome": "uova",
+          "quantita": 6,
+          "unita": "pz"
+        },
+        {
+          "nome": "peperoni friarelli",
+          "quantita": 500,
+          "unita": "g"
+        },
+        {
+          "nome": "cipolla",
+          "quantita": 1,
+          "unita": "pz"
+        },
+        {
+          "nome": "pomodori",
+          "quantita": 8,
+          "unita": "pz"
+        },
+        {
+          "nome": "prezzemolo",
+          "quantita": 1,
+          "unita": "ciuffo"
+        },
+        {
+          "nome": "basilico",
+          "quantita": 4,
+          "unita": "foglie"
+        },
+        {
+          "nome": "peperoncino",
+          "quantita": 1,
+          "unita": "pz"
+        },
+        {
+          "nome": "olio extravergine d'oliva",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        },
+        {
+          "nome": "sale",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        }
+      ],
+      "preparazione": [
+        "Appassire la cipolla nell'olio, unire i friarielli puliti, i pomodori pelati sfilettati, prezzemolo, peperoncino, basilico e sale.",
+        "Quando il sugo è denso, unire le uova battute e cuocere finché l'albume si rapprende."
+      ]
+    },
+    {
+      "id": "molise-lenticchie-con-patate",
+      "titolo": "Lenticchie con patate",
+      "porzioni_base": 4,
+      "tag": {
+        "regione": "Molise",
+        "stile": "cucina povera",
+        "categoria": "primo"
+      },
+      "ingredienti": [
+        {
+          "nome": "lenticchie",
+          "quantita": 300,
+          "unita": "g"
+        },
+        {
+          "nome": "patate",
+          "quantita": 300,
+          "unita": "g"
+        },
+        {
+          "nome": "aglio",
+          "quantita": 1,
+          "unita": "spicchio"
+        },
+        {
+          "nome": "sedano",
+          "quantita": 1,
+          "unita": "costa"
+        },
+        {
+          "nome": "passata di pomodoro",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        },
+        {
+          "nome": "olio d'oliva",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        },
+        {
+          "nome": "sale",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        }
+      ],
+      "preparazione": [
+        "Lessare le lenticchie con aglio, sedano, olio, sale e passata di pomodoro.",
+        "Quando sono quasi cotte aggiungere le patate a tocchetti e ultimare la cottura."
+      ]
+    },
+    {
+      "id": "molise-cicoria-formaggio-pomodori",
+      "titolo": "Cicoria formaggio e pomodori",
+      "porzioni_base": 4,
+      "tag": {
+        "regione": "Molise",
+        "stile": "cucina povera",
+        "categoria": "contorno"
+      },
+      "ingredienti": [
+        {
+          "nome": "cicoria",
+          "quantita": 1000,
+          "unita": "g"
+        },
+        {
+          "nome": "pancetta",
+          "quantita": 100,
+          "unita": "g"
+        },
+        {
+          "nome": "pomodori",
+          "quantita": 300,
+          "unita": "g"
+        },
+        {
+          "nome": "formaggio",
+          "quantita": 50,
+          "unita": "g"
+        },
+        {
+          "nome": "aglio",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        },
+        {
+          "nome": "olio d'oliva",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        }
+      ],
+      "preparazione": [
+        "Lessare la cicoria; a parte soffriggere pomodori, pancetta e aglio in olio aggiungendo un bicchiere d'acqua.",
+        "Mescolare la cicoria con il sugo, cospargere di formaggio e servire."
+      ]
+    },
+    {
+      "id": "piemonte-cajettes-di-pane",
+      "titolo": "Cajettes di pane",
+      "porzioni_base": 4,
+      "tag": {
+        "regione": "Piemonte",
+        "stile": "cucina povera",
+        "categoria": "primo"
+      },
+      "ingredienti": [
+        {
+          "nome": "pane di segale raffermo",
+          "quantita": 250,
+          "unita": "g"
+        },
+        {
+          "nome": "farina",
+          "quantita": 120,
+          "unita": "g"
+        },
+        {
+          "nome": "latte",
+          "quantita": 350,
+          "unita": "ml"
+        },
+        {
+          "nome": "burro",
+          "quantita": 100,
+          "unita": "g"
+        },
+        {
+          "nome": "uovo",
+          "quantita": 1,
+          "unita": "pz"
+        },
+        {
+          "nome": "cipolla",
+          "quantita": 1,
+          "unita": "pz"
+        },
+        {
+          "nome": "sale",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        }
+      ],
+      "preparazione": [
+        "Ammollare il pane a dadini nel latte, strizzarlo e ripassarlo nel burro con la cipolla tritata.",
+        "Far intiepidire, unire 100 g di farina, uovo e sale, formare delle spolette e passarle nella farina rimasta.",
+        "Lessare in acqua bollente salata, scolare a galla e condire con il restante burro fuso."
+      ]
+    },
+    {
+      "id": "piemonte-patate-alla-savoiarda",
+      "titolo": "Patate alla savoiarda",
+      "porzioni_base": 4,
+      "tag": {
+        "regione": "Piemonte",
+        "stile": "cucina povera",
+        "categoria": "contorno"
+      },
+      "ingredienti": [
+        {
+          "nome": "patate",
+          "quantita": 1000,
+          "unita": "g"
+        },
+        {
+          "nome": "latte",
+          "quantita": 1,
+          "unita": "bicchiere"
+        },
+        {
+          "nome": "burro",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        },
+        {
+          "nome": "groviera",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        },
+        {
+          "nome": "sale",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        },
+        {
+          "nome": "pepe",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        }
+      ],
+      "preparazione": [
+        "Sbollentare per 10 minuti le patate a fette regolari, scolarle al dente e sistemarle in una teglia imburrata.",
+        "Distribuire groviera a dadini, burro fuso, sale, pepe e latte e infornare a 200°C per 15-20 minuti."
+      ]
+    },
+    {
+      "id": "piemonte-la-panada",
+      "titolo": "La panada",
+      "porzioni_base": 4,
+      "tag": {
+        "regione": "Piemonte",
+        "stile": "cucina povera",
+        "categoria": "primo"
+      },
+      "ingredienti": [
+        {
+          "nome": "brodo di carne",
+          "quantita": 2000,
+          "unita": "ml"
+        },
+        {
+          "nome": "pane casereccio",
+          "quantita": 250,
+          "unita": "g"
+        }
+      ],
+      "preparazione": [
+        "Portare a bollore il brodo di carne, unire il pane spezzettato a mano e cuocere per 30 minuti mescolando continuamente."
+      ]
+    },
+    {
+      "id": "piemonte-acciughe-al-verde",
+      "titolo": "Acciughe al verde",
+      "porzioni_base": 8,
+      "tag": {
+        "regione": "Piemonte",
+        "stile": "cucina povera",
+        "categoria": "antipasto"
+      },
+      "ingredienti": [
+        {
+          "nome": "acciughe sottosale",
+          "quantita": 200,
+          "unita": "g"
+        },
+        {
+          "nome": "prezzemolo",
+          "quantita": 1,
+          "unita": "mazzetto"
+        },
+        {
+          "nome": "peperoncino piccante",
+          "quantita": 1,
+          "unita": "pz"
+        },
+        {
+          "nome": "aglio",
+          "quantita": 1,
+          "unita": "spicchio"
+        },
+        {
+          "nome": "aceto",
+          "quantita": 1,
+          "unita": "cucchiaio"
+        },
+        {
+          "nome": "olio d'oliva",
+          "quantita": 1,
+          "unita": "bicchiere"
+        },
+        {
+          "nome": "mollica di pane",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        }
+      ],
+      "preparazione": [
+        "Dissalare e diliscare le acciughe; tritare finemente aglio, prezzemolo e peperoncino e unirli all'olio e alla mollica imbevuta d'aceto.",
+        "Alternare strati di acciughe e salsa verde in un contenitore e far riposare 24 ore prima di servire su pane tostato."
+      ]
+    },
+    {
+      "id": "puglia-cocule",
+      "titolo": "Cocule",
+      "porzioni_base": 4,
+      "tag": {
+        "regione": "Puglia",
+        "stile": "cucina povera",
+        "categoria": "secondo"
+      },
+      "ingredienti": [
+        {
+          "nome": "patate",
+          "quantita": 4,
+          "unita": "pz"
+        },
+        {
+          "nome": "pane raffermo tritato",
+          "quantita": 180,
+          "unita": "g"
+        },
+        {
+          "nome": "uovo",
+          "quantita": 1,
+          "unita": "pz"
+        },
+        {
+          "nome": "pecorino semistagionato",
+          "quantita": 1,
+          "unita": "cucchiaio"
+        },
+        {
+          "nome": "ricotta forte",
+          "quantita": 0.5,
+          "unita": "cucchiaio"
+        },
+        {
+          "nome": "passata di pomodoro",
+          "quantita": 500,
+          "unita": "ml"
+        },
+        {
+          "nome": "scalogno",
+          "quantita": 0.5,
+          "unita": "pz"
+        },
+        {
+          "nome": "latte",
+          "quantita": null,
+          "unita": null,
+          "nota": "un po'"
+        },
+        {
+          "nome": "prezzemolo e menta",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        },
+        {
+          "nome": "cacioricotta",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        },
+        {
+          "nome": "sale",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        },
+        {
+          "nome": "pepe",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        }
+      ],
+      "preparazione": [
+        "Cuocere per 15-20 minuti la passata di pomodoro con scalogno soffritto e sale.",
+        "Impastare le patate lesse schiacciate con pecorino, ricotta forte, uovo, pane raffermo, poco latte, prezzemolo, menta, sale e pepe.",
+        "Formare delle polpettine, disporle in una teglia con il sugo, grattugiarvi sopra cacioricotta e infornare a 180°C per 30 minuti."
+      ]
+    },
+    {
+      "id": "puglia-paparine-cu-lle-ulie",
+      "titolo": "Paparine cu lle ulie (rosolacci con le olive)",
+      "porzioni_base": 4,
+      "tag": {
+        "regione": "Puglia",
+        "stile": "cucina povera",
+        "categoria": "contorno"
+      },
+      "ingredienti": [
+        {
+          "nome": "paparine (rosolacci)",
+          "quantita": 2000,
+          "unita": "g"
+        },
+        {
+          "nome": "lapazi",
+          "quantita": 300,
+          "unita": "g"
+        },
+        {
+          "nome": "olive nere",
+          "quantita": 200,
+          "unita": "g"
+        },
+        {
+          "nome": "aglio",
+          "quantita": 2,
+          "unita": "spicchi"
+        },
+        {
+          "nome": "peperoncino",
+          "quantita": 1,
+          "unita": "pz"
+        },
+        {
+          "nome": "olio extravergine d'oliva",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        },
+        {
+          "nome": "sale",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        }
+      ],
+      "preparazione": [
+        "Lavare con cura paparine e lapazi, rosolare l'aglio nell'olio, aggiungere le verdure ancora bagnate e stufare coperto a fuoco basso.",
+        "Unire olive nere, peperoncino e sale e completare la cottura."
+      ]
+    },
+    {
+      "id": "puglia-farinella-e-rape-stufate",
+      "titolo": "Farinella e rape stufate",
+      "porzioni_base": 4,
+      "tag": {
+        "regione": "Puglia",
+        "stile": "cucina povera",
+        "categoria": "piatto unico"
+      },
+      "ingredienti": [
+        {
+          "nome": "farinella (farina di ceci e orzo tostati)",
+          "quantita": 1000,
+          "unita": "g"
+        },
+        {
+          "nome": "cime di rape",
+          "quantita": 2000,
+          "unita": "g"
+        },
+        {
+          "nome": "olio extravergine d'oliva",
+          "quantita": 200,
+          "unita": "ml"
+        },
+        {
+          "nome": "aglio",
+          "quantita": 1,
+          "unita": "spicchio"
+        },
+        {
+          "nome": "alloro",
+          "quantita": 2,
+          "unita": "foglie"
+        },
+        {
+          "nome": "sale",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        }
+      ],
+      "preparazione": [
+        "Dorare l'aglio nell'olio, unire alloro, cime di rape lavate e sale e cuocere coperto a fuoco lento per circa 15 minuti.",
+        "Servire nei piatti le rape stufate con a fianco la farinella e un cucchiaio d'olio crudo."
+      ]
+    },
+    {
+      "id": "puglia-cialledde",
+      "titolo": "Cialledde",
+      "porzioni_base": 4,
+      "tag": {
+        "regione": "Puglia",
+        "stile": "cucina povera",
+        "categoria": "primo"
+      },
+      "ingredienti": [
+        {
+          "nome": "pane casareccio raffermo",
+          "quantita": 1000,
+          "unita": "g"
+        },
+        {
+          "nome": "cetrioli",
+          "quantita": 250,
+          "unita": "g"
+        },
+        {
+          "nome": "pomodori maturi",
+          "quantita": 500,
+          "unita": "g"
+        },
+        {
+          "nome": "peperone verde",
+          "quantita": 100,
+          "unita": "g"
+        },
+        {
+          "nome": "cipolla rossa",
+          "quantita": 1,
+          "unita": "pz"
+        },
+        {
+          "nome": "olio extravergine d'oliva",
+          "quantita": 4,
+          "unita": "cucchiai"
+        },
+        {
+          "nome": "aglio",
+          "quantita": 1,
+          "unita": "testa piccola"
+        },
+        {
+          "nome": "origano",
+          "quantita": 1,
+          "unita": "cucchiaio"
+        },
+        {
+          "nome": "basilico",
+          "quantita": null,
+          "unita": null,
+          "nota": "qualche foglia"
+        },
+        {
+          "nome": "sale",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        }
+      ],
+      "preparazione": [
+        "Tagliare a dadi pane e cetrioli, a spicchi i pomodori, a listarelle il peperone e tritare l'aglio; tenere la cipolla affettata 10 minuti in acqua fredda.",
+        "Riunire tutto in una zuppiera, coprire con acqua fredda e condire con sale, origano, basilico e olio."
+      ]
+    },
+    {
+      "id": "sardegna-zuppa-gallurese",
+      "titolo": "Zuppa gallurese",
+      "porzioni_base": 6,
+      "tag": {
+        "regione": "Sardegna",
+        "stile": "cucina povera",
+        "categoria": "primo"
+      },
+      "ingredienti": [
+        {
+          "nome": "pane raffermo",
+          "quantita": 1500,
+          "unita": "g"
+        },
+        {
+          "nome": "carne mista (pecora e manzo)",
+          "quantita": 1500,
+          "unita": "g"
+        },
+        {
+          "nome": "formaggio vaccino fresco",
+          "quantita": 800,
+          "unita": "g"
+        },
+        {
+          "nome": "pecorino sardo grattugiato",
+          "quantita": 100,
+          "unita": "g"
+        },
+        {
+          "nome": "cipolle grandi",
+          "quantita": 2,
+          "unita": "pz"
+        },
+        {
+          "nome": "prezzemolo",
+          "quantita": 1.5,
+          "unita": "mazzetti"
+        },
+        {
+          "nome": "burro o strutto",
+          "quantita": 50,
+          "unita": "g"
+        },
+        {
+          "nome": "sedano",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        },
+        {
+          "nome": "menta",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        },
+        {
+          "nome": "concentrato di pomodoro",
+          "quantita": null,
+          "unita": null,
+          "nota": "1/2 tubetto"
+        },
+        {
+          "nome": "sale",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        }
+      ],
+      "preparazione": [
+        "Preparare un brodo facendo bollire per 2 ore la carne con 2 litri d'acqua, sedano, cipolle, prezzemolo e concentrato di pomodoro.",
+        "Alternare in una teglia unta strati di pane raffermo, brodo filtrato, pecorino con menta e prezzemolo e formaggio vaccino a fette.",
+        "Infornare a 180°C per 1 ora e servire calda."
+      ]
+    },
+    {
+      "id": "sardegna-frittelle-finocchietto",
+      "titolo": "Frittelle sarde di finocchietto selvatico",
+      "porzioni_base": 4,
+      "tag": {
+        "regione": "Sardegna",
+        "stile": "cucina povera",
+        "categoria": "antipasto"
+      },
+      "ingredienti": [
+        {
+          "nome": "finocchietti selvatici",
+          "quantita": 500,
+          "unita": "g"
+        },
+        {
+          "nome": "farina",
+          "quantita": 100,
+          "unita": "g"
+        },
+        {
+          "nome": "latte",
+          "quantita": 0.5,
+          "unita": "bicchiere"
+        },
+        {
+          "nome": "uova",
+          "quantita": 2,
+          "unita": "pz"
+        },
+        {
+          "nome": "olio per friggere",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        },
+        {
+          "nome": "sale",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        }
+      ],
+      "preparazione": [
+        "Sbollentare i finocchietti a pezzetti in acqua salata, scolarli e farli raffreddare.",
+        "Preparare una pastella con uova, farina, 100 g d'acqua, latte e sale, immergervi i finocchietti e friggere in olio bollente."
+      ]
+    },
+    {
+      "id": "sardegna-culurgionis-di-patate",
+      "titolo": "Culurgionis di patate",
+      "porzioni_base": 4,
+      "tag": {
+        "regione": "Sardegna",
+        "stile": "cucina povera",
+        "categoria": "primo"
+      },
+      "ingredienti": [
+        {
+          "nome": "patate",
+          "quantita": 600,
+          "unita": "g"
+        },
+        {
+          "nome": "farina",
+          "quantita": 500,
+          "unita": "g"
+        },
+        {
+          "nome": "pecorino",
+          "quantita": 300,
+          "unita": "g"
+        },
+        {
+          "nome": "pecorino stagionato",
+          "quantita": 100,
+          "unita": "g"
+        },
+        {
+          "nome": "sugo di pomodoro",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        },
+        {
+          "nome": "strutto",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        },
+        {
+          "nome": "menta",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        },
+        {
+          "nome": "aglio",
+          "quantita": 2,
+          "unita": "spicchi"
+        },
+        {
+          "nome": "sale",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        }
+      ],
+      "preparazione": [
+        "Impastare farina, strutto e acqua fino a ottenere un impasto morbido e far riposare.",
+        "Schiacciare le patate lesse e condirle con menta, pecorino grattugiato e aglio tritato.",
+        "Stendere la sfoglia, ricavare dischetti, farcirli e chiuderli pizzicando i bordi; cuocere in acqua salata, condire con sugo e pecorino e ripassare 10 minuti in forno."
+      ]
+    },
+    {
+      "id": "sicilia-spaghetti-mollica-uva-passa",
+      "titolo": "Spaghetti con mollica fritta e uva passa",
+      "porzioni_base": 4,
+      "tag": {
+        "regione": "Sicilia",
+        "stile": "cucina povera",
+        "categoria": "primo"
+      },
+      "ingredienti": [
+        {
+          "nome": "spaghetti",
+          "quantita": 350,
+          "unita": "g"
+        },
+        {
+          "nome": "uva sultanina",
+          "quantita": 50,
+          "unita": "g"
+        },
+        {
+          "nome": "melanzana",
+          "quantita": 1,
+          "unita": "pz"
+        },
+        {
+          "nome": "pangrattato",
+          "quantita": 4,
+          "unita": "cucchiai"
+        },
+        {
+          "nome": "aglio",
+          "quantita": 1,
+          "unita": "spicchio"
+        },
+        {
+          "nome": "prezzemolo tritato",
+          "quantita": 1,
+          "unita": "cucchiaio"
+        },
+        {
+          "nome": "vino bianco",
+          "quantita": 0.5,
+          "unita": "bicchiere"
+        },
+        {
+          "nome": "olio extravergine d'oliva",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        },
+        {
+          "nome": "sale",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        },
+        {
+          "nome": "pepe nero",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        }
+      ],
+      "preparazione": [
+        "Dorare l'aglio nell'olio, toglierlo e abbrustolire il pangrattato con sale e pepe; ammollare l'uvetta nel vino bianco.",
+        "Friggere la melanzana a dadini in olio bollente; cuocere gli spaghetti al dente e condirli con uvetta strizzata, melanzane, prezzemolo, pangrattato e olio."
+      ]
+    },
+    {
+      "id": "sicilia-fasuola-cu-l-accia",
+      "titolo": "I fasuola cu l'accia",
+      "porzioni_base": 4,
+      "tag": {
+        "regione": "Sicilia",
+        "stile": "cucina povera",
+        "categoria": "primo"
+      },
+      "ingredienti": [
+        {
+          "nome": "fagioli cannellini secchi",
+          "quantita": 500,
+          "unita": "g"
+        },
+        {
+          "nome": "sedano",
+          "quantita": 1,
+          "unita": "mazzo"
+        },
+        {
+          "nome": "cipolla bianca",
+          "quantita": 0.5,
+          "unita": "pz"
+        },
+        {
+          "nome": "olio extravergine d'oliva",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        },
+        {
+          "nome": "sale",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        }
+      ],
+      "preparazione": [
+        "Ammollare i fagioli per almeno 8 ore; dorare la cipolla tritata nell'olio, aggiungere acqua e portare a bollore.",
+        "Unire sale e fagioli, dopo 20 minuti aggiungere il sedano tagliato grossolanamente e cuocere per circa 1 ora."
+      ]
+    },
+    {
+      "id": "sicilia-favette-fresche-con-le-uova",
+      "titolo": "Favette fresche con le uova",
+      "porzioni_base": 4,
+      "tag": {
+        "regione": "Sicilia",
+        "stile": "cucina povera",
+        "categoria": "secondo"
+      },
+      "ingredienti": [
+        {
+          "nome": "favette fresche",
+          "quantita": 1000,
+          "unita": "g"
+        },
+        {
+          "nome": "uova",
+          "quantita": 4,
+          "unita": "pz"
+        },
+        {
+          "nome": "cipolletta fresca",
+          "quantita": 1,
+          "unita": "pz"
+        },
+        {
+          "nome": "olio extravergine d'oliva",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        },
+        {
+          "nome": "sale",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        },
+        {
+          "nome": "pepe",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        }
+      ],
+      "preparazione": [
+        "Sbucciare le fave e soffriggere la cipolletta con olio e poca acqua.",
+        "Unire fave, sale, pepe e 1-2 mestoli d'acqua e cuocere per 10 minuti, poi rompere le uova sopra lasciando il tuorlo morbido."
+      ]
+    },
+    {
+      "id": "sicilia-zuppa-di-sarde",
+      "titolo": "Zuppa di sarde",
+      "porzioni_base": 4,
+      "tag": {
+        "regione": "Sicilia",
+        "stile": "cucina povera",
+        "categoria": "secondo"
+      },
+      "ingredienti": [
+        {
+          "nome": "sardine pulite",
+          "quantita": 1000,
+          "unita": "g"
+        },
+        {
+          "nome": "cipolle",
+          "quantita": 2,
+          "unita": "pz"
+        },
+        {
+          "nome": "sedano",
+          "quantita": 2,
+          "unita": "gambi"
+        },
+        {
+          "nome": "carota",
+          "quantita": 1,
+          "unita": "pz"
+        },
+        {
+          "nome": "patata",
+          "quantita": 1,
+          "unita": "pz"
+        },
+        {
+          "nome": "prezzemolo",
+          "quantita": 1,
+          "unita": "mazzetto"
+        },
+        {
+          "nome": "aglio",
+          "quantita": 1,
+          "unita": "spicchio"
+        },
+        {
+          "nome": "peperoncino piccante",
+          "quantita": 1,
+          "unita": "pz"
+        },
+        {
+          "nome": "olio extravergine d'oliva",
+          "quantita": 100,
+          "unita": "ml"
+        },
+        {
+          "nome": "vino bianco",
+          "quantita": 100,
+          "unita": "ml"
+        },
+        {
+          "nome": "salsa di pomodoro",
+          "quantita": 50,
+          "unita": "ml"
+        },
+        {
+          "nome": "sale",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        },
+        {
+          "nome": "pepe",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        }
+      ],
+      "preparazione": [
+        "Preparare un fumetto bollendo per 20 minuti le lische delle sarde con gli scarti delle verdure e i gambi di prezzemolo.",
+        "Rosolare le verdure a dadini nell'olio per 15 minuti, sfumare col vino bianco, unire pomodoro, peperoncino e le sarde aperte a libro.",
+        "Cuocere per 15 minuti bagnando con il fumetto caldo senza mescolare, poi completare con prezzemolo tritato e olio a crudo."
+      ]
+    },
+    {
+      "id": "sicilia-pasta-con-pangrattato",
+      "titolo": "Pasta alla siciliana con pangrattato",
+      "porzioni_base": 2,
+      "tag": {
+        "regione": "Sicilia",
+        "stile": "cucina povera",
+        "categoria": "primo"
+      },
+      "ingredienti": [
+        {
+          "nome": "pasta",
+          "quantita": 200,
+          "unita": "g"
+        },
+        {
+          "nome": "pangrattato",
+          "quantita": 2,
+          "unita": "cucchiai"
+        },
+        {
+          "nome": "ricotta salata stagionata",
+          "quantita": 1,
+          "unita": "cucchiaio"
+        },
+        {
+          "nome": "marsala",
+          "quantita": 1,
+          "unita": "cucchiaio"
+        },
+        {
+          "nome": "olio extravergine d'oliva",
+          "quantita": 1,
+          "unita": "cucchiaio"
+        },
+        {
+          "nome": "pepe nero",
+          "quantita": null,
+          "unita": null,
+          "nota": "1 punta di cucchiaino"
+        }
+      ],
+      "preparazione": [
+        "Abbrustolire in padella antiaderente il pangrattato con la ricotta salata e il marsala mescolando fino a doratura.",
+        "Scolare la pasta al dente, condire con olio d'oliva, il composto tostato e pepe nero."
+      ]
+    },
+    {
+      "id": "toscana-la-ribollita",
+      "titolo": "La ribollita",
+      "porzioni_base": 6,
+      "tag": {
+        "regione": "Toscana",
+        "stile": "cucina povera",
+        "categoria": "primo"
+      },
+      "ingredienti": [
+        {
+          "nome": "fagioli bianchi",
+          "quantita": 300,
+          "unita": "g"
+        },
+        {
+          "nome": "cavolo nero",
+          "quantita": 2,
+          "unita": "mazzi"
+        },
+        {
+          "nome": "cavolo cappuccio",
+          "quantita": 0.5,
+          "unita": "pz"
+        },
+        {
+          "nome": "spinaci",
+          "quantita": 200,
+          "unita": "g"
+        },
+        {
+          "nome": "pomodori maturi",
+          "quantita": 250,
+          "unita": "g"
+        },
+        {
+          "nome": "pane toscano raffermo",
+          "quantita": 400,
+          "unita": "g"
+        },
+        {
+          "nome": "sedano",
+          "quantita": 1,
+          "unita": "costa"
+        },
+        {
+          "nome": "carota",
+          "quantita": 1,
+          "unita": "pz"
+        },
+        {
+          "nome": "cipolla",
+          "quantita": 1,
+          "unita": "pz"
+        },
+        {
+          "nome": "patata",
+          "quantita": 1,
+          "unita": "pz"
+        },
+        {
+          "nome": "aglio",
+          "quantita": 2,
+          "unita": "spicchi"
+        },
+        {
+          "nome": "concentrato di pomodoro",
+          "quantita": 1,
+          "unita": "cucchiaio"
+        },
+        {
+          "nome": "brodo di carne",
+          "quantita": 2000,
+          "unita": "ml"
+        },
+        {
+          "nome": "olio extravergine d'oliva",
+          "quantita": 150,
+          "unita": "ml"
+        },
+        {
+          "nome": "cotenne di maiale",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        },
+        {
+          "nome": "pecorino grattugiato",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        },
+        {
+          "nome": "timo, salvia e prezzemolo",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        },
+        {
+          "nome": "sale",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        },
+        {
+          "nome": "pepe nero",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        }
+      ],
+      "preparazione": [
+        "Lessare i fagioli ammollati con cotenne e salvia, poi passarne metà al passaverdure.",
+        "Rosolare il battuto di cipolla, aglio, sedano, carota e prezzemolo nell'olio, aggiungere le verdure tagliate, concentrato e brodo e cuocere 30 minuti.",
+        "Unire i fagioli passati, poi quelli interi e il timo e servire sul pane raffermo con pecorino grattugiato."
+      ]
+    },
+    {
+      "id": "toscana-pappa-al-pomodoro",
+      "titolo": "Pappa al pomodoro",
+      "porzioni_base": 4,
+      "tag": {
+        "regione": "Toscana",
+        "stile": "cucina povera",
+        "categoria": "primo"
+      },
+      "ingredienti": [
+        {
+          "nome": "passata di pomodoro",
+          "quantita": 800,
+          "unita": "g"
+        },
+        {
+          "nome": "pane toscano raffermo",
+          "quantita": 300,
+          "unita": "g"
+        },
+        {
+          "nome": "brodo vegetale",
+          "quantita": 1000,
+          "unita": "ml"
+        },
+        {
+          "nome": "basilico",
+          "quantita": 1,
+          "unita": "mazzetto"
+        },
+        {
+          "nome": "olio extravergine d'oliva",
+          "quantita": 35,
+          "unita": "g"
+        },
+        {
+          "nome": "aglio",
+          "quantita": 2,
+          "unita": "spicchi"
+        },
+        {
+          "nome": "zucchero",
+          "quantita": 2,
+          "unita": "g"
+        },
+        {
+          "nome": "sale",
+          "quantita": 2,
+          "unita": "g"
+        },
+        {
+          "nome": "pepe macinato",
+          "quantita": 2,
+          "unita": "g"
+        }
+      ],
+      "preparazione": [
+        "Tostare in forno a 200°C le fette sottili di pane toscano e strofinarle con l'aglio sbucciato.",
+        "Disporre il pane in padella alta, coprire con passata di pomodoro, brodo vegetale e zucchero e cuocere a fuoco basso per 40-50 minuti mescolando.",
+        "Aggiustare di sale e pepe, profumare con basilico fresco e servire con abbondante olio d'oliva."
+      ]
+    },
+    {
+      "id": "toscana-la-panzanella",
+      "titolo": "La panzanella",
+      "porzioni_base": 4,
+      "tag": {
+        "regione": "Toscana",
+        "stile": "cucina povera",
+        "categoria": "primo"
+      },
+      "ingredienti": [
+        {
+          "nome": "pane raffermo",
+          "quantita": 400,
+          "unita": "g"
+        },
+        {
+          "nome": "pomodori maturi",
+          "quantita": 3,
+          "unita": "pz"
+        },
+        {
+          "nome": "cipolla rossa",
+          "quantita": 1,
+          "unita": "pz"
+        },
+        {
+          "nome": "basilico",
+          "quantita": 1,
+          "unita": "mazzetto"
+        },
+        {
+          "nome": "olio extravergine d'oliva",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        },
+        {
+          "nome": "sale",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        },
+        {
+          "nome": "pepe",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        },
+        {
+          "nome": "aceto",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        }
+      ],
+      "preparazione": [
+        "Ammollare il pane raffermo in acqua, strizzarlo bene e sbriciolarlo in un'insalatiera.",
+        "Unire pomodori a spicchi, cipolla ad anelli e basilico spezzettato, condire con olio, aceto, sale e pepe e far riposare in frigo 15 minuti."
+      ]
+    },
+    {
+      "id": "toscana-acquacotta-maremmana",
+      "titolo": "Acquacotta maremmana",
+      "porzioni_base": 6,
+      "tag": {
+        "regione": "Toscana",
+        "stile": "cucina povera",
+        "categoria": "primo"
+      },
+      "ingredienti": [
+        {
+          "nome": "uova",
+          "quantita": 6,
+          "unita": "pz"
+        },
+        {
+          "nome": "cipolle",
+          "quantita": 3,
+          "unita": "pz"
+        },
+        {
+          "nome": "pomodori rossi maturi",
+          "quantita": 400,
+          "unita": "g"
+        },
+        {
+          "nome": "foglie di sedano",
+          "quantita": 1,
+          "unita": "mazzo"
+        },
+        {
+          "nome": "brodo vegetale",
+          "quantita": 1200,
+          "unita": "ml"
+        },
+        {
+          "nome": "pane casalingo raffermo",
+          "quantita": null,
+          "unita": null,
+          "nota": "6 fette"
+        },
+        {
+          "nome": "basilico",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        },
+        {
+          "nome": "pecorino fresco",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        },
+        {
+          "nome": "olio d'oliva",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        },
+        {
+          "nome": "sale",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        },
+        {
+          "nome": "pepe",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        }
+      ],
+      "preparazione": [
+        "Appassire le cipolle affettate nell'olio per 20-30 minuti, aggiungere il brodo vegetale caldo e sobbollire per altri 30 minuti.",
+        "Unire pomodori pelati a cubetti, foglie di sedano tritate, basilico, sale e pepe, poi rompere le uova direttamente nella zuppa cuocendole 3-4 minuti.",
+        "Servire nelle scodelle su pane tostato e scaglie di pecorino."
+      ]
+    },
+    {
+      "id": "trentino-grostl",
+      "titolo": "Gröstl",
+      "porzioni_base": 2,
+      "tag": {
+        "regione": "Trentino-Alto Adige",
+        "stile": "cucina povera",
+        "categoria": "piatto unico"
+      },
+      "ingredienti": [
+        {
+          "nome": "patate",
+          "quantita": 450,
+          "unita": "g"
+        },
+        {
+          "nome": "speck",
+          "quantita": 100,
+          "unita": "g"
+        },
+        {
+          "nome": "cipolle medie",
+          "quantita": 2,
+          "unita": "pz"
+        },
+        {
+          "nome": "uova",
+          "quantita": 2,
+          "unita": "pz"
+        },
+        {
+          "nome": "olio extravergine d'oliva",
+          "quantita": 3,
+          "unita": "cucchiai"
+        },
+        {
+          "nome": "burro",
+          "quantita": 1,
+          "unita": "noce"
+        },
+        {
+          "nome": "sale",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        },
+        {
+          "nome": "pepe",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        }
+      ],
+      "preparazione": [
+        "Lessare le patate con la buccia lasciandole leggermente sode, sbucciarle e tagliarle a fette; stufare le cipolle affettate in poco olio.",
+        "Dorare le patate in padella con olio e burro, unire lo speck a listarelle e infine le cipolle.",
+        "Servire caldo con sopra le uova cotte al tegamino."
+      ]
+    },
+    {
+      "id": "trentino-canederli-altoatesini",
+      "titolo": "Canederli altoatesini",
+      "porzioni_base": 4,
+      "tag": {
+        "regione": "Trentino-Alto Adige",
+        "stile": "cucina povera",
+        "categoria": "primo"
+      },
+      "ingredienti": [
+        {
+          "nome": "mollica di pane secco",
+          "quantita": 350,
+          "unita": "g"
+        },
+        {
+          "nome": "farina",
+          "quantita": 100,
+          "unita": "g"
+        },
+        {
+          "nome": "burro",
+          "quantita": 100,
+          "unita": "g"
+        },
+        {
+          "nome": "uova",
+          "quantita": 4,
+          "unita": "pz"
+        },
+        {
+          "nome": "latte",
+          "quantita": 250,
+          "unita": "ml"
+        },
+        {
+          "nome": "brodo di carne",
+          "quantita": 1500,
+          "unita": "ml"
+        },
+        {
+          "nome": "prezzemolo tritato",
+          "quantita": null,
+          "unita": null,
+          "nota": "1 pugno"
+        },
+        {
+          "nome": "noce moscata",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        },
+        {
+          "nome": "sale",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        }
+      ],
+      "preparazione": [
+        "Mescolare la mollica sbriciolata con burro ammorbidito, uova, farina, prezzemolo, noce moscata, sale e latte tiepido e far riposare 30 minuti.",
+        "Formare palline da 5 cm e cuocerle nel brodo di carne bollente per 20 minuti."
+      ]
+    },
+    {
+      "id": "trentino-crespelle-alla-trentina",
+      "titolo": "Crespelle alla trentina",
+      "porzioni_base": 4,
+      "tag": {
+        "regione": "Trentino-Alto Adige",
+        "stile": "cucina povera",
+        "categoria": "primo"
+      },
+      "ingredienti": [
+        {
+          "nome": "latte",
+          "quantita": 200,
+          "unita": "g"
+        },
+        {
+          "nome": "farina",
+          "quantita": 75,
+          "unita": "g"
+        },
+        {
+          "nome": "uova",
+          "quantita": 2,
+          "unita": "pz"
+        },
+        {
+          "nome": "radicchio",
+          "quantita": 500,
+          "unita": "g"
+        },
+        {
+          "nome": "cipolla",
+          "quantita": 1,
+          "unita": "pz"
+        },
+        {
+          "nome": "pancetta affumicata",
+          "quantita": 50,
+          "unita": "g"
+        },
+        {
+          "nome": "burro",
+          "quantita": 40,
+          "unita": "g"
+        },
+        {
+          "nome": "parmigiano",
+          "quantita": 2,
+          "unita": "cucchiai"
+        },
+        {
+          "nome": "besciamella",
+          "quantita": 200,
+          "unita": "g"
+        },
+        {
+          "nome": "noce moscata",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        },
+        {
+          "nome": "sale",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        },
+        {
+          "nome": "pepe",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        }
+      ],
+      "preparazione": [
+        "Preparare la pastella con uova, burro, farina, sale e latte freddo, far riposare 15 minuti e cuocere le crespelle.",
+        "Rosolare cipolla e pancetta nel burro, aggiungere il radicchio tagliuzzato e cuocere 10 minuti; unire besciamella, noce moscata e parmigiano.",
+        "Farcire le crespelle, piegarle in 4, cospargere di parmigiano e burro e infornare a 180°C per 15 minuti."
+      ]
+    },
+    {
+      "id": "trentino-alborelle-e-polenta",
+      "titolo": "Alborelle e polenta alla maniera trentina",
+      "porzioni_base": 4,
+      "tag": {
+        "regione": "Trentino-Alto Adige",
+        "stile": "cucina povera",
+        "categoria": "piatto unico"
+      },
+      "ingredienti": [
+        {
+          "nome": "alborelle essiccate",
+          "quantita": 16,
+          "unita": "pz"
+        },
+        {
+          "nome": "farina",
+          "quantita": 70,
+          "unita": "g"
+        },
+        {
+          "nome": "patate",
+          "quantita": 700,
+          "unita": "g"
+        },
+        {
+          "nome": "formaggio Vezzena",
+          "quantita": 100,
+          "unita": "g"
+        },
+        {
+          "nome": "cipolla",
+          "quantita": 1,
+          "unita": "pz"
+        },
+        {
+          "nome": "olio extravergine d'oliva",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        },
+        {
+          "nome": "burro",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        },
+        {
+          "nome": "sale",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        },
+        {
+          "nome": "pepe nero",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        }
+      ],
+      "preparazione": [
+        "Far rinvenire le alborelle in acqua calda e sale; lessare le patate conservando l'acqua.",
+        "Schiacciare le patate unendo farina, sale, pepe, acqua di cottura fino a ottenere una polenta morbida e infine il Vezzena a dadini.",
+        "Soffriggere le alborelle in olio e burro con cipolla tritata e unirle alla polenta."
+      ]
+    },
+    {
+      "id": "umbria-parmigiana-di-gobbi",
+      "titolo": "Parmigiana di gobbi",
+      "porzioni_base": 6,
+      "tag": {
+        "regione": "Umbria",
+        "stile": "cucina povera",
+        "categoria": "secondo"
+      },
+      "ingredienti": [
+        {
+          "nome": "gobbo (cardo)",
+          "quantita": 2500,
+          "unita": "g"
+        },
+        {
+          "nome": "passata di pomodoro",
+          "quantita": 2000,
+          "unita": "ml"
+        },
+        {
+          "nome": "burro",
+          "quantita": 100,
+          "unita": "g"
+        },
+        {
+          "nome": "farina",
+          "quantita": 500,
+          "unita": "g"
+        },
+        {
+          "nome": "uova",
+          "quantita": 4,
+          "unita": "pz"
+        },
+        {
+          "nome": "parmigiano grattugiato",
+          "quantita": 150,
+          "unita": "g"
+        },
+        {
+          "nome": "limone",
+          "quantita": 1,
+          "unita": "pz"
+        },
+        {
+          "nome": "olio extravergine d'oliva",
+          "quantita": null,
+          "unita": null,
+          "nota": "per friggere"
+        },
+        {
+          "nome": "sale",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        }
+      ],
+      "preparazione": [
+        "Pulire il gobbo, tagliarlo a pezzi da 8 cm, metterlo in acqua e limone e lessarlo al dente.",
+        "Infarinare i pezzi freddi, passarli nell'uovo sbattuto e friggerli in olio extravergine.",
+        "Alternare in teglia imburrata almeno 5 strati di pomodoro cotto, gobbi fritti, fiocchetti di burro e parmigiano e cuocere in forno per 40 minuti."
+      ]
+    },
+    {
+      "id": "umbria-cipollata-umbra",
+      "titolo": "Cipollata umbra",
+      "porzioni_base": 4,
+      "tag": {
+        "regione": "Umbria",
+        "stile": "cucina povera",
+        "categoria": "secondo"
+      },
+      "ingredienti": [
+        {
+          "nome": "cipolle",
+          "quantita": 1000,
+          "unita": "g"
+        },
+        {
+          "nome": "pomodori pelati",
+          "quantita": 400,
+          "unita": "g"
+        },
+        {
+          "nome": "lardo",
+          "quantita": 50,
+          "unita": "g"
+        },
+        {
+          "nome": "olio d'oliva",
+          "quantita": 2,
+          "unita": "cucchiai"
+        },
+        {
+          "nome": "parmigiano grattugiato",
+          "quantita": 50,
+          "unita": "g"
+        },
+        {
+          "nome": "uova",
+          "quantita": 2,
+          "unita": "pz"
+        },
+        {
+          "nome": "basilico",
+          "quantita": 3,
+          "unita": "foglie"
+        },
+        {
+          "nome": "sale",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        },
+        {
+          "nome": "pepe",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        }
+      ],
+      "preparazione": [
+        "Affettare finemente le cipolle e lasciarle a bagno una notte in acqua fredda.",
+        "Soffriggere il lardo battuto nell'olio, unire cipolle scolate, sale, pepe e basilico, poi i pelati passati e 1 litro d'acqua e cuocere 90 minuti.",
+        "Fuori dal fuoco incorporare parmigiano e uova sbattute e servire con crostini."
+      ]
+    },
+    {
+      "id": "umbria-gallina-mbriaca",
+      "titolo": "Gallina 'mbriaca",
+      "porzioni_base": 6,
+      "tag": {
+        "regione": "Umbria",
+        "stile": "cucina povera",
+        "categoria": "secondo"
+      },
+      "ingredienti": [
+        {
+          "nome": "pollo ruspante a pezzi",
+          "quantita": 1,
+          "unita": "pz"
+        },
+        {
+          "nome": "vino rosso",
+          "quantita": 1000,
+          "unita": "ml"
+        },
+        {
+          "nome": "cipolla piccola",
+          "quantita": 1,
+          "unita": "pz"
+        },
+        {
+          "nome": "sedano",
+          "quantita": 1,
+          "unita": "costa"
+        },
+        {
+          "nome": "carota",
+          "quantita": 1,
+          "unita": "pz"
+        },
+        {
+          "nome": "aglio",
+          "quantita": 1,
+          "unita": "spicchio"
+        },
+        {
+          "nome": "timo fresco",
+          "quantita": 1,
+          "unita": "rametto"
+        },
+        {
+          "nome": "salvia, rosmarino e prezzemolo",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        },
+        {
+          "nome": "farina",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        },
+        {
+          "nome": "olio d'oliva",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        },
+        {
+          "nome": "pepe in grani",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        },
+        {
+          "nome": "sale",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        }
+      ],
+      "preparazione": [
+        "Marinare il pollo in frigorifero per una notte con 750 ml di vino rosso, cipolla, aglio, carota, sedano, prezzemolo e pepe in grani.",
+        "Rosolare il pollo scolato nell'olio con un mazzetto di rosmarino, salvia e timo, salare, infarinare leggermente e bagnare con il vino rimasto.",
+        "Cuocere coperto a fuoco lento finché la carne è tenera."
+      ]
+    },
+    {
+      "id": "umbria-spaghetti-del-lago",
+      "titolo": "Spaghetti del lago",
+      "porzioni_base": 4,
+      "tag": {
+        "regione": "Umbria",
+        "stile": "cucina povera",
+        "categoria": "primo"
+      },
+      "ingredienti": [
+        {
+          "nome": "spaghetti sottili",
+          "quantita": 300,
+          "unita": "g"
+        },
+        {
+          "nome": "uova di regina (carpa)",
+          "quantita": 300,
+          "unita": "g"
+        },
+        {
+          "nome": "concentrato di pomodoro",
+          "quantita": 1,
+          "unita": "cucchiaio"
+        },
+        {
+          "nome": "vino bianco secco",
+          "quantita": 1,
+          "unita": "bicchiere"
+        },
+        {
+          "nome": "aglio",
+          "quantita": 2,
+          "unita": "spicchi"
+        },
+        {
+          "nome": "cipolla",
+          "quantita": 1,
+          "unita": "pz"
+        },
+        {
+          "nome": "olio d'oliva",
+          "quantita": 3,
+          "unita": "cucchiai"
+        },
+        {
+          "nome": "peperoncino",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        },
+        {
+          "nome": "sale",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        }
+      ],
+      "preparazione": [
+        "Soffriggere cipolla, aglio e peperoncino nell'olio, sfumare con il vino bianco e unire il concentrato di pomodoro diluito in acqua tiepida.",
+        "Aggiungere le uova di regina per pochi minuti e condire gli spaghetti cotti al dente."
+      ]
+    },
+    {
+      "id": "valle-d-aosta-frittata-di-ortiche",
+      "titolo": "Frittata di ortiche",
+      "porzioni_base": 4,
+      "tag": {
+        "regione": "Valle d'Aosta",
+        "stile": "cucina povera",
+        "categoria": "secondo"
+      },
+      "ingredienti": [
+        {
+          "nome": "uova",
+          "quantita": 6,
+          "unita": "pz"
+        },
+        {
+          "nome": "punte di ortica",
+          "quantita": 600,
+          "unita": "g"
+        },
+        {
+          "nome": "parmigiano grattugiato",
+          "quantita": 3,
+          "unita": "cucchiai"
+        },
+        {
+          "nome": "olio extravergine d'oliva",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        },
+        {
+          "nome": "sale",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        }
+      ],
+      "preparazione": [
+        "Lavare le punte di ortica e farle saltare in padella leggermente unta d'olio finché si inteneriscono.",
+        "Versare sopra le uova sbattute con parmigiano e sale e cuocere fino a rapprendere la frittata."
+      ]
+    },
+    {
+      "id": "valle-d-aosta-minestra-di-latte-e-castagne",
+      "titolo": "Minestra di latte e castagne",
+      "porzioni_base": 4,
+      "tag": {
+        "regione": "Valle d'Aosta",
+        "stile": "cucina povera",
+        "categoria": "primo"
+      },
+      "ingredienti": [
+        {
+          "nome": "castagne secche senza scorza",
+          "quantita": 250,
+          "unita": "g"
+        },
+        {
+          "nome": "latte",
+          "quantita": 1500,
+          "unita": "ml"
+        },
+        {
+          "nome": "pinoli",
+          "quantita": 1,
+          "unita": "cucchiaio"
+        },
+        {
+          "nome": "uvetta",
+          "quantita": 1,
+          "unita": "cucchiaio"
+        },
+        {
+          "nome": "sale",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        }
+      ],
+      "preparazione": [
+        "Ammollare le castagne secche per un giorno in acqua tiepida, poi lessarle in acqua per 2 ore salando alla fine.",
+        "Scolarle e cuocerle nel latte per altri 45 minuti, unendo infine pinoli e uvetta ammollata."
+      ]
+    },
+    {
+      "id": "valle-d-aosta-panzerotti-alla-marmellata",
+      "titolo": "Panzerotti alla marmellata",
+      "porzioni_base": 6,
+      "tag": {
+        "regione": "Valle d'Aosta",
+        "stile": "cucina povera",
+        "categoria": "dolce"
+      },
+      "ingredienti": [
+        {
+          "nome": "patate",
+          "quantita": 200,
+          "unita": "g"
+        },
+        {
+          "nome": "farina",
+          "quantita": 200,
+          "unita": "g"
+        },
+        {
+          "nome": "lievito di birra",
+          "quantita": 20,
+          "unita": "g"
+        },
+        {
+          "nome": "uovo",
+          "quantita": 1,
+          "unita": "pz"
+        },
+        {
+          "nome": "burro",
+          "quantita": 150,
+          "unita": "g"
+        },
+        {
+          "nome": "zucchero",
+          "quantita": 60,
+          "unita": "g"
+        },
+        {
+          "nome": "latte",
+          "quantita": 3,
+          "unita": "cucchiai"
+        },
+        {
+          "nome": "confettura di frutta",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        },
+        {
+          "nome": "sale",
+          "quantita": null,
+          "unita": null,
+          "nota": "1 pizzico"
+        }
+      ],
+      "preparazione": [
+        "Impastare le patate lesse schiacciate con farina, lievito sciolto in 2 cucchiai di latte tiepido, uovo, burro fuso, sale e zucchero e far lievitare 1 ora.",
+        "Stendere la sfoglia, tagliare a quadretti, farcire con confettura, chiudere a mezzaluna e far lievitare 30 minuti.",
+        "Spennellare con tuorlo e latte e infornare a 180°C per circa 15 minuti."
+      ]
+    },
+    {
+      "id": "valle-d-aosta-seuppetta-de-cogne",
+      "titolo": "Seuppetta de Cogne",
+      "porzioni_base": 6,
+      "tag": {
+        "regione": "Valle d'Aosta",
+        "stile": "cucina povera",
+        "categoria": "primo"
+      },
+      "ingredienti": [
+        {
+          "nome": "fontina dolce a fettine",
+          "quantita": 500,
+          "unita": "g"
+        },
+        {
+          "nome": "burro",
+          "quantita": 200,
+          "unita": "g"
+        },
+        {
+          "nome": "riso",
+          "quantita": 500,
+          "unita": "g"
+        },
+        {
+          "nome": "pane integrale raffermo",
+          "quantita": 1000,
+          "unita": "g"
+        },
+        {
+          "nome": "brodo di carne",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        },
+        {
+          "nome": "sale",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        }
+      ],
+      "preparazione": [
+        "Tostare il riso nel burro e portarlo quasi a cottura con il brodo di carne; rosolare a parte le fette di pane nel burro.",
+        "Alternare in teglia strati di pane, riso e fontina terminando con fontina, bagnare con brodo e burro fuso e infornare a 180°C per 10 minuti."
+      ]
+    },
+    {
+      "id": "valle-d-aosta-zuppa-ruaro",
+      "titolo": "Zuppa Ruarò",
+      "porzioni_base": 4,
+      "tag": {
+        "regione": "Valle d'Aosta",
+        "stile": "cucina povera",
+        "categoria": "primo"
+      },
+      "ingredienti": [
+        {
+          "nome": "porro grosso",
+          "quantita": 1,
+          "unita": "pz"
+        },
+        {
+          "nome": "pane rustico raffermo",
+          "quantita": 0.5,
+          "unita": "pagnotta"
+        },
+        {
+          "nome": "formaggio Fontina",
+          "quantita": 250,
+          "unita": "g"
+        },
+        {
+          "nome": "brodo di carne o vegetale",
+          "quantita": 500,
+          "unita": "ml"
+        },
+        {
+          "nome": "burro",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        },
+        {
+          "nome": "sale",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        },
+        {
+          "nome": "pepe",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        }
+      ],
+      "preparazione": [
+        "Sbollentare il porro pulito e tagliarlo in sfoglie; abbrustolire il pane a fette sotto il grill.",
+        "Alternare in cocotte imburrate pane, sfoglie di porro, sale e fontina a fette, versare il brodo fino al bordo e infornare coperto con alluminio a 160°C per 30 minuti."
+      ]
+    },
+    {
+      "id": "veneto-sarde-in-saor",
+      "titolo": "Sarde in saor",
+      "porzioni_base": 4,
+      "tag": {
+        "regione": "Veneto",
+        "stile": "cucina povera",
+        "categoria": "antipasto"
+      },
+      "ingredienti": [
+        {
+          "nome": "sarde freschissime",
+          "quantita": 500,
+          "unita": "g"
+        },
+        {
+          "nome": "cipolle bianche",
+          "quantita": 500,
+          "unita": "g"
+        },
+        {
+          "nome": "farina 00",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        },
+        {
+          "nome": "olio di semi di arachide",
+          "quantita": null,
+          "unita": null,
+          "nota": "per friggere"
+        },
+        {
+          "nome": "olio extravergine d'oliva",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        },
+        {
+          "nome": "zucchero",
+          "quantita": 1,
+          "unita": "cucchiaio"
+        },
+        {
+          "nome": "aceto bianco",
+          "quantita": 0.5,
+          "unita": "bicchiere"
+        },
+        {
+          "nome": "uva sultanina",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        },
+        {
+          "nome": "pinoli",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        },
+        {
+          "nome": "sale",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        },
+        {
+          "nome": "pepe",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        }
+      ],
+      "preparazione": [
+        "Pulire le sarde lasciando la codina, infarinarle e friggerle in olio di semi bollente, poi salarle.",
+        "Stufare lentamente le cipolle affettate fini in olio d'oliva, salare, pepare, aggiungere zucchero e aceto e far evaporare, poi unire uvetta e pinoli.",
+        "Versare il saor caldo sulle sarde e far riposare un giorno prima di servire."
+      ]
+    },
+    {
+      "id": "veneto-pizza-di-polenta",
+      "titolo": "Pizza di polenta erbette e fiori",
+      "porzioni_base": 4,
+      "tag": {
+        "regione": "Veneto",
+        "stile": "cucina povera",
+        "categoria": "piatto unico"
+      },
+      "ingredienti": [
+        {
+          "nome": "polenta di mais precotta",
+          "quantita": 150,
+          "unita": "g"
+        },
+        {
+          "nome": "sugo di ciliegini",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        },
+        {
+          "nome": "mozzarella",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        },
+        {
+          "nome": "funghi porcini secchi",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        },
+        {
+          "nome": "misto erbe per pizza",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        },
+        {
+          "nome": "petali eduli essiccati (fiordaliso, topinambur, monarda)",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        },
+        {
+          "nome": "sale",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        },
+        {
+          "nome": "pepe",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        }
+      ],
+      "preparazione": [
+        "Cuocere per 10 minuti la farina di mais in 750 ml di acqua salata con un trito di erbe per pizza.",
+        "Stendere la polenta in teglia allo spessore di 5-6 mm e cuocere a 230°C per 10 minuti.",
+        "Farcire con sugo, mozzarella, funghi, pepe ed erbe, infornare altri 4-5 minuti e completare con i petali essiccati."
+      ]
+    },
+    {
+      "id": "veneto-risotto-ai-fegatini-di-pollo",
+      "titolo": "Risotto ai fegatini di pollo",
+      "porzioni_base": 4,
+      "tag": {
+        "regione": "Veneto",
+        "stile": "cucina povera",
+        "categoria": "primo"
+      },
+      "ingredienti": [
+        {
+          "nome": "riso Roma",
+          "quantita": 400,
+          "unita": "g"
+        },
+        {
+          "nome": "cipolla",
+          "quantita": 1,
+          "unita": "pz"
+        },
+        {
+          "nome": "prezzemolo",
+          "quantita": 1,
+          "unita": "ciuffo"
+        },
+        {
+          "nome": "salvia",
+          "quantita": 2,
+          "unita": "foglie"
+        },
+        {
+          "nome": "brodo di pollo",
+          "quantita": 900,
+          "unita": "ml"
+        },
+        {
+          "nome": "parmigiano grattugiato",
+          "quantita": 40,
+          "unita": "g"
+        },
+        {
+          "nome": "olio extravergine d'oliva",
+          "quantita": 3,
+          "unita": "cucchiai"
+        },
+        {
+          "nome": "fegatini di pollo",
+          "quantita": 8,
+          "unita": "pz"
+        },
+        {
+          "nome": "sale",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        },
+        {
+          "nome": "pepe",
+          "quantita": null,
+          "unita": null,
+          "nota": "q.b."
+        }
+      ],
+      "preparazione": [
+        "Ammorbidire la cipolla tritata nell'olio con la salvia, unire i fegatini di pollo a pezzi e insaporire.",
+        "Versare il riso, coprire con il brodo di pollo, salare e cuocere per 18 minuti; mantecare con prezzemolo tritato e parmigiano."
+      ]
+    },
+    {
+      "id": "veneto-sardine-alla-muranese",
+      "titolo": "Sardine alla muranese",
+      "porzioni_base": 4,
+      "tag": {
+        "regione": "Veneto",
+        "stile": "cucina povera",
+        "categoria": "secondo"
+      },
+      "ingredienti": [
+        {
+          "nome": "sardine",
+          "quantita": 1000,
+          "unita": "g"
+        },
+        {
+          "nome": "acciughe sottosale",
+          "quantita": 200,
+          "unita": "g"
+        },
+        {
+          "nome": "pangrattato",
+          "quantita": 2,
+          "unita": "cucchiai"
+        },
+        {
+          "nome": "olio d'oliva",
+          "quantita": 4,
+          "unita": "cucchiai"
+        }
+      ],
+      "preparazione": [
+        "Aprire a libro le sardine pulite e diliscare le acciughe dissalate.",
+        "Adagiare mezzo filetto d'acciuga su ogni sardina, arrotolare dalla testa verso la coda e sistemarle strette in una pirofila.",
+        "Cospargere con pangrattato e olio e cuocere in forno a 180°C per circa 20 minuti."
+      ]
+    }
+  ]
+}
